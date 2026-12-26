@@ -1,0 +1,74 @@
+\section{Introduction}\label{sec:intro}
+
+Let $x$ be uniform on $\{-1,1\}^n$. A \emph{halfspace}, or linear threshold function, is the sign of an affine form on the cube. The points where the form is zero are called \emph{ties}, and we fix one sign $b\in\{-1,1\}$ for all of them. For $a\in\R^n$ and $s\in\R$ let
+\begin{equation}\label{eq:f}
+ f(x)=\sgn(a\cdot x-s)\ \text{ if }a\cdot x\ne s,\qquad f(x)=b\ \text{ if }a\cdot x=s .
+\end{equation}
+Its Fourier weight on degrees $0$ and $1$ is
+\[
+ W^{\le1}(f)=(\E f)^2+\sum_{i=1}^n(\E f(x)x_i)^2 .
+\]
+
+\begin{conjecture}
+Every halfspace $f$ satisfies $W^{\le1}(f)\ge\frac2\pi$.
+\end{conjecture}
+
+This is Conjecture~5.3 in the book of O'Donnell~\cite{OD}. It is usually attributed to Benjamini, Kalai and Schramm~\cite[Remark~3.7]{BKS}. The weights of the majority of an odd number of bits tend to $2/\pi=0.6366\ldots$, so the constant cannot be larger. The conjecture is open, and it remains open after this paper.
+
+\begin{theorem}\label{thm:main}
+Let $n\ge0$, $a\in\R^n$, $s\in\R$ and $b\in\{-1,1\}$. The function $f$ in~\eqref{eq:f} satisfies
+\[
+ W^{\le1}(f)\ge\frac{63}{100}.
+\]
+\end{theorem}
+
+\step{What was known}
+Gotsman and Linial~\cite{GL} observed that $W^{\le1}(f)\ge\frac12$. De, Diakonikolas and Servedio~\cite{DDS} proved $\frac12+c$ with an absolute constant $c>0$. Fang and Wang~\cite{FW} obtained $0.55100929$, and Eriksson~\cite{Er} obtained $\frac{625}{1024}=0.6103\ldots$, which is the best earlier bound as far as we know. The bound $\frac2\pi$ itself is known under restrictions on the coefficients. It holds for small coefficients~\cite{P1}, for example if all of them are at most $1/3000$ times the norm of the coefficient vector~\cite{P2}. It also holds if the halfspace agrees with the majority of some of the bits whenever these bits have a strict majority~\cite{P2}.
+
+\step{The idea}
+One more bit removes the threshold (Section~\ref{sec:red}). So let $f=\sgn(a\cdot x)$ with $\abs a=1$ and no ties, and let $\chi$ be the vector of its first-order coefficients. Then $a\cdot\chi=\E\abs{a\cdot x}$, and
+\begin{equation}\label{eq:first}
+ W^{\le1}(f)=\abs\chi^2\ge F(a)^2,\qquad F(a)=\E\abs{a\cdot x} .
+\end{equation}
+This proves the theorem for all $a$ with $F(a)\ge\sqrt{0.63}=0.7937\ldots$. But $F$ can be smaller. It is $1/\sqrt2$ for two equal coefficients, the minimum by Szarek's theorem~\cite{Sz}, and $3/4$ for four equal ones. For every even $k\ge4$ the vector with $k$ equal nonzero coefficients is a strict local minimum of $F$ on the sphere~\cite[Proposition~B.2]{FW}. So we need two arguments.
+
+\emph{Near a block.} Let $\nu=(2,\dots,2,1,\dots,1,0,\dots,0)$ with an even number of ones. The form $\nu\cdot x$ vanishes at some points of the cube. If $a$ is close to a multiple of~$\nu$, then $f$ is mostly the sign of $\nu\cdot x$, and where this form vanishes the rest of $a$ decides. This gives $\chi$ a component of a definite size orthogonal to~$\nu$, however the rest of $a$ is distributed. We obtain an explicit number $C_\nu$, the \emph{cap} of~$\nu$, such that $W^{\le1}(f)\ge0.63$ if $a\cdot\nu>C_\nu$.
+
+\emph{Away from the blocks.} It remains to show $F(a)\ge\sqrt{0.63}$ if $a\cdot\nu\le C_\nu$ for all blocks~$\nu$. For this we use four finite sums of cosines $G(y)=\sum_jc_j(1-\cos(\pi jy/5))$ with $c_j\ge0$ and at most $40$ terms, which satisfy $G(y)\le\abs y+\frac1{40\,000}$ for all real~$y$. Since the $x_i$ are independent,
+\begin{equation}\label{eq:idea}
+ F(a)\ge\sum_jc_j\Bigl(1-\prod_i\cos\frac{\pi ja_i}5\Bigr)-\frac1{40\,000} .
+\end{equation}
+The usual formula $\abs y=\frac2\pi\int_0^\infty(1-\cos ty)\,t^{-2}dt$ would lead to the same products at all frequencies $t>0$, and then the high frequencies need an argument of their own. In~\eqref{eq:idea} there are at most $40$ products. They have to be bounded from above, so negative products do no harm. A product can only be close to $1$ if the vector $(ja_i/5)_i$ is close to an integer vector with even coordinate sum. As $a$ is sorted, such a vector is a block if its entries are at most two, and we know that $a$ is not close to the direction of a block. The products with larger entries are estimated without the caps.
+
+\emph{Why the dimension does not matter.} We sort the coefficients, $a_1\ge a_2\ge\dots\ge0$, and enclose the first few in intervals. For all later ones we use only that they lie between $0$ and one common bound, together with a lower bound for the sum of their squares. Both enter the estimates in the same way for any number of coefficients. A tree of cuts divides the sorted vectors into boxes of this type. We call a vector admissible if it satisfies $a\cdot\nu\le C_\nu$ for all blocks~$\nu$. For each box, one of the four sums gives a right side of at least $\sqrt{0.63}$ in~\eqref{eq:idea} for all admissible vectors in the box, or the box contains no admissible vector. The tree has $4601$ nodes, and no box fixes intervals for more than eight coefficients.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=.52cm,y=.42cm,every node/.style={font=\footnotesize}]
+ \draw[->] (-12.4,0)--(12.8,0) node[right] {$y$};
+ \foreach \t in {-10,-5,5,10} \draw (\t,.12)--(\t,-.12) node[below] {$\t$};
+ \draw[densely dashed] (-7.2,7.2)--(0,0)--(7.2,7.2) node[right] {$\abs y$};
+ \draw[thick] plot coordinates {(-12,2.000) (-11.875,1.874) (-11.75,1.749) (-11.625,1.625) (-11.5,1.499) (-11.375,1.374) (-11.25,1.250) (-11.125,1.124) (-11,0.998) (-10.875,0.874) (-10.75,0.749) (-10.625,0.620) (-10.5,0.496) (-10.375,0.374) (-10.25,0.227) (-10.125,0.072) (-10,0.000) (-9.875,0.072) (-9.75,0.227) (-9.625,0.374) (-9.5,0.496) (-9.375,0.620) (-9.25,0.749) (-9.125,0.874) (-9,0.998) (-8.875,1.124) (-8.75,1.250) (-8.625,1.374) (-8.5,1.499) (-8.375,1.625) (-8.25,1.749) (-8.125,1.874) (-8,2.000) (-7.875,2.124) (-7.75,2.249) (-7.625,2.375) (-7.5,2.500) (-7.375,2.624) (-7.25,2.750) (-7.125,2.875) (-7,2.999) (-6.875,3.125) (-6.75,3.250) (-6.625,3.374) (-6.5,3.500) (-6.375,3.625) (-6.25,3.749) (-6.125,3.874) (-6,4.000) (-5.875,4.124) (-5.75,4.248) (-5.625,4.375) (-5.5,4.498) (-5.375,4.619) (-5.25,4.748) (-5.125,4.867) (-5,4.919) (-4.875,4.867) (-4.75,4.748) (-4.625,4.619) (-4.5,4.498) (-4.375,4.375) (-4.25,4.248) (-4.125,4.124) (-4,4.000) (-3.875,3.874) (-3.75,3.749) (-3.625,3.625) (-3.5,3.500) (-3.375,3.374) (-3.25,3.250) (-3.125,3.125) (-3,2.999) (-2.875,2.875) (-2.75,2.750) (-2.625,2.624) (-2.5,2.500) (-2.375,2.375) (-2.25,2.249) (-2.125,2.124) (-2,2.000) (-1.875,1.874) (-1.75,1.749) (-1.625,1.625) (-1.5,1.499) (-1.375,1.374) (-1.25,1.250) (-1.125,1.124) (-1,0.998) (-0.875,0.874) (-0.75,0.749) (-0.625,0.620) (-0.5,0.496) (-0.375,0.374) (-0.25,0.227) (-0.125,0.072) (0,0.000) (0.125,0.072) (0.25,0.227) (0.375,0.374) (0.5,0.496) (0.625,0.620) (0.75,0.749) (0.875,0.874) (1,0.998) (1.125,1.124) (1.25,1.250) (1.375,1.374) (1.5,1.499) (1.625,1.625) (1.75,1.749) (1.875,1.874) (2,2.000) (2.125,2.124) (2.25,2.249) (2.375,2.375) (2.5,2.500) (2.625,2.624) (2.75,2.750) (2.875,2.875) (3,2.999) (3.125,3.125) (3.25,3.250) (3.375,3.374) (3.5,3.500) (3.625,3.625) (3.75,3.749) (3.875,3.874) (4,4.000) (4.125,4.124) (4.25,4.248) (4.375,4.375) (4.5,4.498) (4.625,4.619) (4.75,4.748) (4.875,4.867) (5,4.919) (5.125,4.867) (5.25,4.748) (5.375,4.619) (5.5,4.498) (5.625,4.375) (5.75,4.248) (5.875,4.124) (6,4.000) (6.125,3.874) (6.25,3.749) (6.375,3.625) (6.5,3.500) (6.625,3.374) (6.75,3.250) (6.875,3.125) (7,2.999) (7.125,2.875) (7.25,2.750) (7.375,2.624) (7.5,2.500) (7.625,2.375) (7.75,2.249) (7.875,2.124) (8,2.000) (8.125,1.874) (8.25,1.749) (8.375,1.625) (8.5,1.499) (8.625,1.374) (8.75,1.250) (8.875,1.124) (9,0.998) (9.125,0.874) (9.25,0.749) (9.375,0.620) (9.5,0.496) (9.625,0.374) (9.75,0.227) (9.875,0.072) (10,0.000) (10.125,0.072) (10.25,0.227) (10.375,0.374) (10.5,0.496) (10.625,0.620) (10.75,0.749) (10.875,0.874) (11,0.998) (11.125,1.124) (11.25,1.250) (11.375,1.374) (11.5,1.499) (11.625,1.625) (11.75,1.749) (11.875,1.874) (12,2.000)};
+ \node at (11.2,2.5) {$G$};
+\end{tikzpicture}
+\caption{The first of the four sums. $G$ has period $10$, stays below $5$, and touches $\abs y$ up to a small error at many points of $[-5,5]$. For larger $\abs y$ nothing needs to be proved.}
+\label{fig:G}
+\end{figure}
+
+\step{What the proof takes from others}
+\emph{The plan is Eriksson's.} In~\cite{Er} the two projections, on a form and on its ties, give the weight near a block (Lemmas~4 to~6 there, with random matchings on the ties, for flat blocks and for one two; Lemma~7 treats two twos by convexity). Section~6 and Appendix~A there contain a covering of the remaining vectors that is valid in all dimensions. It branches on the sorted coefficients with a common upper bound for the tail, passes new bounds on to the neighbouring intervals, uses the tail estimate that is~\eqref{eq:tail} below, and minimizes the distance to the even lattice over a table of blocks. For $625/1024$ it needs $4996$ subdivisions and intervals for at most nine coefficients. There the products are integrated over cells of frequencies, and the high frequencies are estimated separately.
+
+\emph{The method for the first moment is that of Nichols.} Appendix~A of~\cite{Ni} proves lower bounds for means of functions of $\abs{a\cdot x}$ from finitely many cosines: a pointwise minorant, checked on a grid with an allowance $B/(8N^2)$ for the chords, bounds for the products of cosines that do not depend on the number of coefficients, and trees of closed boxes. The minorants there are combinations of moments and of cosines with both signs, chosen for each box, for piecewise linear functions that determine the least value of $F$ for a given sum of the two largest coefficients. Here one of four fixed sums with nonnegative weights lies directly below~$\abs y$, only upper bounds for the products are needed, and the sorted coefficients are exposed one after another. Related finite sums of cosines, products and subdivisions are used for tails of Rademacher sums in~\cite[Sections~5 and~6]{Ni2} and for the average Hamming distance by Fang and Huang~\cite{FH} and Koegler~\cite{Ko}. Hollom and Portier~\cite{HP} subdivide the values of the leading coefficients for a bound on probabilities. The bound of a product of cosines by the distance to the integer lattice is well known~\cite[proof of Theorem~4.2]{RV}. The parity of the nearest lattice point is used in~\cite{Er} and~\cite{Ni}.
+
+\emph{Flat blocks in the work of Nichols.} Section~4 of~\cite{Ni} has the flat case of our projections for the first moment. For even $k\ge6$ it contains a lower bound for the absolute mean of a form on the balanced slice with further independent signs, with the constant $\frac{17}{25}$, and the bound for $F$ by a projection on a flat block and its ties. It also tests a pair together with a flat block behind it by the sign of one form. This is the nearest relative of our joint test. The joint test concerns two pairs, it bounds the weight and not~$F$, and the ratio of the two forms that it compares varies with~$x$.
+
+\emph{The four sums} are known extremal polynomials up to rounding. They are due to Ganelius~\cite{Ga} and Carneiro~\cite{Ca}, as explained in Section~\ref{sec:cos}.
+
+\emph{What we add} are the estimates near the blocks: a joint test for the first two pairs of coefficients (Section~\ref{sec:small}), projections for blocks with any numbers of twos and ones, and two sharper estimates for one and two twos (Section~\ref{sec:blocks}). Together with the finite sums in Eriksson's covering they give $0.63$.
+
+\step{Notation}
+We write $\abs v$ for the Euclidean norm and $F(v)=\E\abs{v\cdot x}$, where $x$ is uniform on the cube of the dimension of~$v$. A \emph{sign sum} is a form $v\cdot x$. Szarek's inequality~\cite{Sz} is
+\begin{equation}\label{eq:sz}
+ F(v)\ge\frac{\abs v}{\sqrt2}.
+\end{equation}
+It holds as well for $\E\abs{c+v\cdot x}$ with $(c^2+\abs v^2)^{1/2}$ on the right, because the constant $c$ can be given an independent sign. For even $k$ let $p_k=2^{-k}\binom k{k/2}$, the probability that $k$ signs have the sum zero. All decimal fractions are exact rational numbers.

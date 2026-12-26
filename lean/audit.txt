@@ -1,0 +1,13 @@
+@[reducible] def Halfspace.Cube : ℕ → Type :=
+fun n => Fin n → Bool
+def Halfspace.sg : Bool → ℝ :=
+fun b => if b = true then 1 else -1
+def Halfspace.lin : {n : ℕ} → (Fin n → ℝ) → Halfspace.Cube n → ℝ :=
+fun {n} a x => ∑ i, a i * Halfspace.sg (x i)
+def Halfspace.Ex : {n : ℕ} → (Halfspace.Cube n → ℝ) → ℝ :=
+fun {n} F => (∑ x, F x) / 2 ^ n
+Halfspace.weight_ge_63 : ∀ (n : ℕ) (a : Fin n → ℝ) (s b : ℝ),
+  b = 1 ∨ b = -1 →
+    have f := fun x => if Halfspace.lin a x = s then b else (Halfspace.lin a x - s).sign;
+    63 / 100 ≤ Halfspace.Ex f ^ 2 + ∑ i, (Halfspace.Ex fun x => f x * Halfspace.sg (x i)) ^ 2
+'Halfspace.weight_ge_63' depends on axioms: [propext, Classical.choice, Quot.sound]

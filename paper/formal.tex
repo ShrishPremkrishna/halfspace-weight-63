@@ -1,0 +1,42 @@
+\section{Formal verification}\label{sec:lean}
+
+Theorem~\ref{thm:main} has been proved in Lean~4~\cite{Lean}, version 4.37.0-rc2, with the library mathlib~\cite{mathlib} at commit \texttt{0c200c9b54}. The source is distributed with this paper. The statement is as follows.
+{\small
+\begin{alltt}
+theorem weight\_ge\_63 (n : \(\mathbb{N}\)) (a : Fin n \(\to\) \(\mathbb{R}\)) (s b : \(\mathbb{R}\)) (hb : b = 1 \(\vee\) b = -1) :
+    let f : Cube n \(\to\) \(\mathbb{R}\) := fun x => if lin a x = s then b else Real.sign (lin a x - s)
+    63 / 100 \(\le\) (Ex f) \^{} 2 + \(\sum\) i, (Ex fun x => f x * sg (x i)) \^{} 2
+\end{alltt}
+}
+\noindent Here \texttt{Cube n} is \texttt{Fin n $\to$ Bool}, \texttt{sg} maps \texttt{true} to $1$ and \texttt{false} to~$-1$, \texttt{lin a x} is $a\cdot x$, and \texttt{Ex} is the mean over the cube. These are all the definitions that a reader has to check.
+
+The Lean proof follows the sections of this paper. It is self-contained: it proves Szarek's inequality, the two estimates used in Lemma~\ref{lem:large}, and Lemma~\ref{lem:slice}, which are cited above.
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+& Lean theorem & file\\
+\midrule
+Theorem~\ref{thm:main} & \texttt{weight\_ge\_63} & \texttt{GMain}\\
+Lemma~\ref{lem:red} & \texttt{G.reduce} & \texttt{Reduction}\\
+Lemma~\ref{lem:switch}, Corollary~\ref{cor:proj} & \texttt{G.switch\_test}, \texttt{G.projected\_test} & \texttt{Projection}\\
+Lemma~\ref{lem:joint} & \texttt{G.joint} & \texttt{JointTest}\\
+Lemma~\ref{lem:large}, Proposition~\ref{prop:small} & \texttt{G.large\_pair\_raw}, \texttt{G.small630} & \texttt{SmallBlocks}\\
+Lemma~\ref{lem:slice} & \texttt{Y.form\_lower} & \texttt{SliceMoment}\\
+Proposition~\ref{prop:mixed} & \texttt{G.slope\_zero}, \texttt{G.mixed\_row} & \texttt{Mixed}\\
+Proposition~\ref{prop:sharp} & \texttt{G.one\_row}, \texttt{G.two\_row} & \texttt{Near}\\
+The table of caps & \texttt{G.score630} & \texttt{ScoreReplay}\\
+Proposition~\ref{prop:minorant}, Corollary~\ref{cor:cos} & \texttt{G.Cert.minorant}, \texttt{G.Cert.weighted\_mean} & \texttt{Minorant}\\
+Lemmas~\ref{lem:central} and~\ref{lem:tail} & \texttt{G.Cert.Fits.central\_bound}, \texttt{G.Cert.Fits.side\_bound} & \texttt{Product}\\
+Lemma~\ref{lem:lattice} & \texttt{G.Cert.positive\_block} & \texttt{EvenLattice}\\
+Proposition~\ref{prop:tree} & \texttt{G.far630} & \texttt{GMain}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The caps, the minorants, the table of distances and all leaves of the tree are checked by evaluation in the kernel of Lean. The proof uses the three standard axioms (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}). No result from the literature is assumed, and \texttt{native\_decide} is not used. A script builds everything from the sources and compares the definitions, the statement and the axioms with recorded ones. Two independent proof checkers, \texttt{con-leche} and \texttt{nanoda}, accept the theorem with everything that it uses from mathlib. The first compares it with a statement in a file that imports mathlib alone. Three comparisons with deliberately altered statements fail.
+
+The file \texttt{claims.md} maps the statements and the steps of the proofs to Lean. The Python program \texttt{global\_630\_check.py} checks the certificate with exact integers and rational numbers in a few seconds, independently of Lean. The accounts of other authors' results, of the origin of the weights and of priority are bibliographic.
+
+\section*{Note on AI assistance}
+AI systems found the proof, wrote the Lean formalization and the programs, searched the literature and wrote this paper (Anthropic Claude and OpenAI Codex). No person has checked the arguments. The literature search of 26 December 2026 covered arXiv, the AIRR catalogue, Hexagon, Zenodo, GitHub, the page of this problem at Left to Solve and the general web, mostly in English. It was not exhaustive.

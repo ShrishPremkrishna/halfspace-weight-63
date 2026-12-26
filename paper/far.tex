@@ -1,0 +1,127 @@
+\section{A finite sum of cosines below the absolute value}\label{sec:cos}
+
+The method of this section is that of Nichols~\cite[Appendix~A]{Ni}: a finite sum of cosines below a function of $\abs{a\cdot x}$, checked on a grid with the chord error that we use below, reduces a bound for a mean to finitely many products of cosines, in all dimensions. What differs here is that four fixed sums with nonnegative weights lie below $\abs y$ itself. The certificate contains four lists of nonnegative numbers $c_1,\dots,c_N$, with $N=24$, $30$, $36$ and $40$. All of them are integers divided by $10^9$. For one of the lists let
+\[
+ G(y)=\sum_{j=1}^Nc_j\Bigl(1-\cos\frac{\pi jy}5\Bigr),\qquad\varepsilon=\frac1{40\,000} .
+\]
+
+\begin{proposition}\label{prop:minorant}
+For each of the four lists and all real $y$ we have $G(y)\le\abs y+\varepsilon$.
+\end{proposition}
+
+\begin{proof}
+The lists satisfy $2\sum c_j\le5$. So $G(y)\le5\le\abs y$ for $\abs y\ge5$. As $G$ is even, it remains to consider $0\le y\le5$. Let $B=\sum c_j(\pi j/5)^2$. Then $G''\ge-B$, so that $G(y)+\frac12By^2$ is convex. On an interval of length $\frac1{320}$ the function $G(y)-y$ is therefore at most the larger one of its values at the endpoints plus $\frac B{8\cdot320^2}$. It is sufficient to check
+\begin{equation}\label{eq:mesh}
+ G\Bigl(\frac i{320}\Bigr)+\frac B{8\cdot320^2}\le\frac i{320}+\varepsilon\qquad(0\le i\le1600)
+\end{equation}
+for the four lists. This is a finite calculation. The cosines are reduced to arguments in $[0,\pi]$ and bounded from below by the Taylor polynomial of degree~$18$, with directed rounding.
+\end{proof}
+
+\begin{corollary}\label{cor:cos}
+For $a\in\R^n$ let $P_z(a)=\prod_{i=1}^n\cos(\pi za_i)$. Then for each of the four lists
+\begin{equation}\label{eq:mom}
+ F(a)\ge\sum_{j=1}^Nc_j\bigl(1-P_{j/5}(a)\bigr)-\varepsilon .
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Take the mean of $G(a\cdot x)\le\abs{a\cdot x}+\varepsilon$. By independence and symmetry $\E\cos(\pi za\cdot x)=P_z(a)$.
+\end{proof}
+
+\step{The origin of the weights}
+The proof uses only the integers in the certificate and~\eqref{eq:mesh}. They were found by rounding down the numbers
+\begin{equation}\label{eq:weights}
+ \frac{10}{n^2}\cdot\frac{1-\frac jn-(-1)^j\frac1\pi\sin\frac{\pi j}n}{1+(-1)^j\cos\frac{\pi j}n}\qquad(1\le j<n),\qquad n=25,31,37,41 .
+\end{equation}
+The corresponding polynomials are known. On $[-5,5]$ the function $\abs y$ is $10\dist(\frac y{10},\Z)$, and $\dist(t,\Z)=\frac14+B_2(t+\frac12)-B_2(t)$ with the periodic Bernoulli function $B_2(t)=\{t\}^2-\{t\}+\frac16$. One-sided approximations of $B_2$ by trigonometric polynomials of a given degree, with the interpolation formula, are in Ganelius~\cite[Sections~1 and~3]{Ga}. Carneiro~\cite[Theorem~1, (1.9)--(1.12)]{Ca} proves that such polynomials exist and are optimal, and gives their coefficients explicitly in~\cite[(2.8)--(2.10)]{Ca}. For odd $n$ the minorant for the first term and the majorant for the second one, of degree $n-1$, combine to the polynomial with the coefficients~\eqref{eq:weights}. It meets $\abs y$ at the points $\frac{10i}n$ (Figure~\ref{fig:G}).
+
+\section{Bounds for the products}\label{sec:prod}
+
+Let $a$ be a light vector. A \emph{box} is given by numbers $l_i\ge0$ and $u_i$ for $1\le i\le n_0$ and $t>0$. It may be empty. The vector $a$ lies in the box if
+\begin{equation}\label{eq:box}
+ l_i\le a_i\le u_i\quad(i\le n_0),\qquad 0\le a_i\le t\quad(i>n_0) .
+\end{equation}
+We say that the first $n_0$ coefficients are \emph{exposed}. The dimension $n$ does not appear in the box. Let $u_*=u_1$ if $n_0\ge1$ and $u_*=t$ if $n_0=0$, so that $a_i\le u_*$ for all~$i$. Let $z>0$. Upper bounds for $P_z(a)$ in all dimensions are needed, and we have three of them.
+
+\begin{lemma}[Small arguments]\label{lem:central}
+If $zu_*\le\frac12$ and $\sum l_i^2\le1$, then
+\[
+ P_z(a)\le\exp\Bigl(-\frac{\pi^2}2z^2\Bigl(1-\sum_{i\le n_0}l_i^2\Bigr)\Bigr)\prod_{i\le n_0}\cos(\pi zl_i) .
+\]
+\end{lemma}
+
+\begin{proof}
+The function $e^{y^2/2}\cos y$ is nonincreasing on $[0,\frac\pi2]$ because $y\cos y\le\sin y$. So $\cos(\pi za_i)\le\cos(\pi zl_i)\exp(-\frac{\pi^2}2z^2(a_i^2-l_i^2))$, with $l_i=0$ for $i>n_0$. All factors are nonnegative. We multiply these inequalities and use $\sum a_i^2=1$.
+\end{proof}
+
+\begin{lemma}[The tail]\label{lem:tail}
+Let $d_i$ be the distance of the interval $[zl_i,zu_i]$ from $\Z$, let $V=\max(0,1-\sum_{i\le n_0}u_i^2)$ and $r=\max(0,\min(z,\frac1t-z))$. Then
+\begin{equation}\label{eq:tail}
+ P_z(a)\le\exp\Bigl(-\frac{\pi^2}2r^2V\Bigr)\prod_{i\le n_0}\cos(\pi d_i) .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We have $\abs{\cos\pi y}=\cos(\pi\dist(y,\Z))\le\exp(-\frac{\pi^2}2\dist(y,\Z)^2)$. The first expression bounds the factors with $i\le n_0$. For $0\le c\le t$ we have $\dist(zc,\Z)\ge rc$. Indeed, if $r>0$, then $zc\ge rc$ and $1-zc\ge\frac ct-zc\ge rc$. The sum of $a_i^2$ over $i>n_0$ is at least~$V$.
+\end{proof}
+
+\begin{lemma}[The even lattice]\label{lem:lattice}
+Let $zu_*<\frac52$. If $P_z(a)>0$, then there are $h,k\ge0$ with $k$ even and
+\begin{equation}\label{eq:lattice}
+ P_z(a)\le\exp\Bigl(-\frac{\pi^2}2\bigl(z^2+4h+k-2zs_{h,k}(a)\bigr)\Bigr),
+\end{equation}
+where $s_{0,0}=0$. If $h=k=0$, then $za_1\le\frac12$. If $zt<\frac32$, then $h$ is at most the number of $i\le n_0$ with $zu_i\ge\frac32$.
+\end{lemma}
+
+\begin{proof}
+No $za_i$ is a half-integer, as its cosine would vanish. Let $\beta_i$ be the integer nearest to $za_i$. The vector $\beta$ is nonincreasing with entries in $\{0,1,2\}$. The sign of $\cos(\pi za_i)$ is $(-1)^{\beta_i}$, so the number of ones is even, and $\beta=\nu_{h,k}$. As in the last proof $P_z(a)\le\exp(-\frac{\pi^2}2\abs{za-\beta}^2)$. This is~\eqref{eq:lattice}, since $\abs a=1$. For $\beta=0$ we have $za_1\le\frac12$. If $\beta_i=2$, then $za_i\ge\frac32$. For $i\le n_0$ this gives $zu_i\ge\frac32$, and for $i>n_0$ it gives $zt\ge\frac32$.
+\end{proof}
+
+This estimate is in~\cite[Section~5]{Er}. In order to use it, we need a lower bound for the exponent $D_{h,k}=z^2+d-2zs_{h,k}(a)$, $d=4h+k$, for all blocks that are possible. All our frequencies satisfy $z\le8$.
+\begin{itemize}
+\item If $d>64$, then $D_{h,k}\ge(\sqrt d-z)^2\ge(8-z)^2$. No cap is needed.
+\item If $0<d\le64$, then $D_{h,k}\ge\max(0,z^2+d-2zC_{h,k})$ by the caps of Section~\ref{sec:blocks}.
+\item If $\tilde u_i=u_i$ for $i\le n_0$ and $\tilde u_i=t$ for $i>n_0$, then $s_{h,k}(a)\le\sum_{i\le h}\tilde u_i+\sum_{i\le h+k}\tilde u_i$. This gives another lower bound for $D_{h,k}$. It is used for $d\le24$, together with the cap.
+\item For $h=k=0$ the exponent is $z^2$. This case is left out if $zl_1>\frac12$ (and $n_0\ge1$).
+\end{itemize}
+Let $D$ be the minimum of these lower bounds over the possible blocks. Then $P_z(a)\le\exp(-\frac{\pi^2}2D)$, also if $P_z(a)\le0$. For each frequency and each maximal number of twos a table contains a lower bound for the minimum over the blocks with $d>24$, and the blocks with $d\le24$ that can be below it.
+
+This is the place where the caps are used. If $a$ were a multiple of a block, $a=\nu/\sqrt d$, then the exponent at $z=\sqrt d$ would be zero and the product could be equal to~$1$. The caps say that this does not happen for a light vector.
+
+\section{The covering}\label{sec:tree}
+
+The tree in this section follows~\cite[Section~6 and Appendix~A]{Er}: it branches on the sorted coefficients with a common bound for the tail and passes the new bounds on to the other intervals. The leaves are tested by~\eqref{eq:mom}.
+
+\step{Cuts}
+The root is the box with $n_0=0$ and $t=0.8$. It contains all light vectors. A node that is not a leaf is divided by a number~$c$ in one of two ways.
+\begin{enumerate}
+\item \emph{Cut the interval of $a_i$, $i\le n_0$.} In the lower child $a_i\le c$. Since $a$ is sorted, we replace $u_j$ for all $j\ge i$ and $t$ by their minimum with~$c$. In the upper child $a_i\ge c$, and we replace $l_j$ for all $j\le i$ by $\max(l_j,c)$.
+\item \emph{Cut the next coefficient.} In the lower child $a_{n_0+1}\le c$, and $t$ is replaced by $\min(t,c)$. In the upper child $a_{n_0+1}$ is exposed, with $l=c$ and $u=t$, and $t$ remains the bound for the later ones.
+\end{enumerate}
+Every light vector in a box is in one of its two children. In dimension $n\ge64$ there are always enough coefficients, because no box in the tree exposes more than eight.
+
+\step{Leaves}
+A leaf is rejected at once if some $l_i>u_i$, if $\sum l_i^2>1$, or if the sum of the first two or of the first four lower bounds is larger than $1.18$ or $1.84$, where missing bounds are zero. By Proposition~\ref{prop:small} it contains no light vector. For every other leaf we choose one of the four lists. For each frequency $z=\frac j5$ of the list let $\widehat P_j$ be the bound of Lemma~\ref{lem:central} if $zu_*\le\frac12$, and otherwise one of the bounds from Lemmas~\ref{lem:tail} and~\ref{lem:lattice}. The leaf passes if
+\begin{equation}\label{eq:leaf}
+ \sum_jc_j(1-\widehat P_j)-\varepsilon\ge\sqrt{0.63} .
+\end{equation}
+The bounds $\widehat P_j$ hold for all light vectors in the box. So by~\eqref{eq:mom} and the definition of a light vector the leaf contains no light vector, in any dimension.
+
+\begin{proposition}\label{prop:tree}
+There is a tree with the root above in which every leaf is rejected at once or passes. Therefore no light vector exists in any dimension $n\ge64$.
+\end{proposition}
+
+\begin{proof}
+This is a finite calculation by computer. The tree is a part of the file \texttt{global\_630.json}. The program \texttt{global\_630\_check.py} checks all cuts and leaves in exact arithmetic, and the proof in Lean does so again. Since every light vector is in the root and, with each cut, in one of the two children, it would be in a leaf, and no leaf contains one.
+\end{proof}
+
+The tree has $2300$ cuts and $2301$ leaves. Of the leaves, $156$ are rejected at once, and $858$, $935$, $280$ and $72$ pass with the lists of length $24$, $30$, $36$ and~$40$. The depth is $46$, and at most eight coefficients are exposed. With Lemma~\ref{lem:red} the proposition proves Theorem~\ref{thm:main}.
+
+One leaf has no exposed coefficient. It is the box $0\le a_i\le0.1134$ for all $i$, so it contains every light vector, of any dimension, whose coefficients are at most $0.1134$. It is excluded by the list of length~$40$. Three to five coefficients are exposed in $1911$ of the leaves.
+
+\step{Arithmetic}
+The bounds of the boxes and the caps are integers divided by $10^6$, the numbers $E$ are integers divided by $10^{10}$, and all cosines and exponentials are enclosed in units of $10^{-12}$. The enclosures use
+\[
+ 3.141592653589<\pi<3.141592653590 .
+\]
+The Taylor polynomials of $\cos y$ of degree $18$ and $12$ are a lower and an upper bound for $0\le y\le\pi$. For $y\ge0$ we use $e^{-y}\le(1+2^{-20}y)^{-2^{20}}$, where the power is computed by $20$ squarings, and every step is rounded up. The bounds in~\eqref{eq:leaf} are products of such upper bounds, and both sides of~\eqref{eq:leaf} are squared for the comparison. So the whole calculation is a comparison of integers.

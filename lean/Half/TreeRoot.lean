@@ -1,0 +1,2618 @@
+import Half.TreeData1
+import Half.TreeData2
+import Half.TreeData3
+import Half.TreeData4
+import Half.TreeData5
+import Half.TreeData6
+import Half.TreeData7
+
+/-! # Reassemble the checked subtrees into a proof at the root -/
+
+namespace Halfspace.G.Cert
+
+set_option maxRecDepth 4096
+
+theorem leaf630_0_safe : Safe (rule630 table630) [] 189000 :=
+  verify_safe leaf630_0_ok
+
+theorem leaf630_1_safe : Safe (rule630 table630) [(189000,210000)] 210000 :=
+  verify_safe leaf630_1_ok
+
+theorem leaf630_2_safe : Safe (rule630 table630) [(210000,252000)] 252000 :=
+  verify_safe leaf630_2_ok
+
+theorem leaf630_3_safe : Safe (rule630 table630) [(252000,285600)] 214200 :=
+  verify_safe leaf630_3_ok
+
+theorem leaf630_4_safe : Safe (rule630 table630) [(252000,285600),(214200,235620)] 235620 :=
+  verify_safe leaf630_4_ok
+
+theorem leaf630_5_safe : Safe (rule630 table630) [(252000,285600),(235620,285600)] 214200 :=
+  verify_safe leaf630_5_ok
+
+theorem leaf630_6_safe : Safe (rule630 table630) [(252000,285600),(235620,285600),(214200,257040)] 257040 :=
+  verify_safe leaf630_6_ok
+
+theorem leaf630_7_safe : Safe (rule630 table630) [(257040,285600),(257040,285600),(257040,285600)] 285600 :=
+  verify_safe leaf630_7_ok
+
+theorem leaf630_8_safe : Safe (rule630 table630) [(285600,366240)] 219744 :=
+  verify_safe leaf630_8_ok
+
+theorem leaf630_9_safe : Safe (rule630 table630) [(285600,366240),(219744,249043)] 249043 :=
+  verify_safe leaf630_9_ok
+
+theorem leaf630_10_safe : Safe (rule630 table630) [(285600,366240),(249043,272482)] 217986 :=
+  verify_safe leaf630_10_ok
+
+theorem leaf630_11_safe : Safe (rule630 table630) [(285600,366240),(249043,272482),(217986,272482)] 272482 :=
+  verify_safe leaf630_11_ok
+
+theorem leaf630_12_safe : Safe (rule630 table630) [(285600,366240),(272482,366240)] 219744 :=
+  verify_safe leaf630_12_ok
+
+theorem leaf630_13_safe : Safe (rule630 table630) [(285600,366240),(272482,338113),(219744,249043)] 249043 :=
+  verify_safe leaf630_13_ok
+
+theorem leaf630_14_safe : Safe (rule630 table630) [(338113,366240),(338113,366240),(219744,249043)] 249043 :=
+  verify_safe leaf630_14_ok
+
+theorem leaf630_15_safe : Safe (rule630 table630) [(285600,366240),(272482,347488),(249043,272482)] 217986 :=
+  verify_safe leaf630_15_ok
+
+theorem leaf630_16_safe : Safe (rule630 table630) [(285600,366240),(272482,347488),(249043,272482),(217986,272482)] 272482 :=
+  verify_safe leaf630_16_ok
+
+theorem leaf630_17_safe : Safe (rule630 table630) [(347488,366240),(347488,366240),(249043,272482)] 272482 :=
+  verify_safe leaf630_17_ok
+
+theorem leaf630_18_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234)] 218426 :=
+  verify_safe leaf630_18_ok
+
+theorem leaf630_19_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234),(218426,240268)] 240268 :=
+  verify_safe leaf630_19_ok
+
+theorem leaf630_20_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234),(240268,291234)] 218426 :=
+  verify_safe leaf630_20_ok
+
+theorem leaf630_21_safe : Safe (rule630 table630) [(285600,350112),(272482,291234),(272482,291234),(240268,291234),(218426,291234)] 291234 :=
+  verify_safe leaf630_21_ok
+
+theorem leaf630_22_safe : Safe (rule630 table630) [(350112,366240),(272482,291234),(272482,291234),(240268,291234),(218426,291234)] 291234 :=
+  verify_safe leaf630_22_ok
+
+theorem leaf630_23_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240)] 219744 :=
+  verify_safe leaf630_23_ok
+
+theorem leaf630_24_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(219744,249043)] 249043 :=
+  verify_safe leaf630_24_ok
+
+theorem leaf630_25_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(249043,295922)] 251534 :=
+  verify_safe leaf630_25_ok
+
+theorem leaf630_26_safe : Safe (rule630 table630) [(291234,366240),(291234,321236),(272482,321236),(249043,295922),(251534,295922)] 295922 :=
+  verify_safe leaf630_26_ok
+
+theorem leaf630_27_safe : Safe (rule630 table630) [(321236,366240),(321236,366240),(272482,347488),(249043,295922),(251534,295922)] 295922 :=
+  verify_safe leaf630_27_ok
+
+theorem leaf630_28_safe : Safe (rule630 table630) [(347488,366240),(347488,366240),(347488,366240),(249043,295922),(251534,295922)] 295922 :=
+  verify_safe leaf630_28_ok
+
+theorem leaf630_29_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240)] 219744 :=
+  verify_safe leaf630_29_ok
+
+theorem leaf630_30_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240),(219744,249043)] 249043 :=
+  verify_safe leaf630_30_ok
+
+theorem leaf630_31_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240),(249043,272482)] 272482 :=
+  verify_safe leaf630_31_ok
+
+theorem leaf630_32_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,331081),(295922,331081),(272482,331081)] 248311 :=
+  verify_safe leaf630_32_ok
+
+theorem leaf630_33_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,331081),(295922,331081),(272482,331081),(248311,331081)] 331081 :=
+  verify_safe leaf630_33_ok
+
+theorem leaf630_34_safe : Safe (rule630 table630) [(331081,366240),(331081,366240),(331081,366240),(295922,366240),(272482,366240)] 256368 :=
+  verify_safe leaf630_34_ok
+
+theorem leaf630_35_safe : Safe (rule630 table630) [(331081,366240),(331081,366240),(331081,366240),(295922,366240),(272482,366240),(256368,366240)] 366240 :=
+  verify_safe leaf630_35_ok
+
+theorem leaf630_36_safe : Safe (rule630 table630) [(366240,420000)] 252000 :=
+  verify_safe leaf630_36_ok
+
+theorem leaf630_37_safe : Safe (rule630 table630) [(366240,420000),(252000,285600)] 257040 :=
+  verify_safe leaf630_37_ok
+
+theorem leaf630_38_safe : Safe (rule630 table630) [(366240,420000),(252000,285600),(257040,285600)] 285600 :=
+  verify_safe leaf630_38_ok
+
+theorem leaf630_39_safe : Safe (rule630 table630) [(366240,420000),(285600,312480)] 265608 :=
+  verify_safe leaf630_39_ok
+
+theorem leaf630_40_safe : Safe (rule630 table630) [(366240,420000),(285600,312480),(265608,312480)] 312480 :=
+  verify_safe leaf630_40_ok
+
+theorem leaf630_41_safe : Safe (rule630 table630) [(366240,420000),(312480,420000)] 252000 :=
+  verify_safe leaf630_41_ok
+
+theorem leaf630_42_safe : Safe (rule630 table630) [(366240,420000),(312480,420000),(252000,272160)] 272160 :=
+  verify_safe leaf630_42_ok
+
+theorem leaf630_43_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,352800)] 246960 :=
+  verify_safe leaf630_43_ok
+
+theorem leaf630_44_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,352800),(246960,268128)] 268128 :=
+  verify_safe leaf630_44_ok
+
+theorem leaf630_45_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,288288),(268128,288288)] 288288 :=
+  verify_safe leaf630_45_ok
+
+theorem leaf630_46_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(288288,352800),(268128,352800)] 246960 :=
+  verify_safe leaf630_46_ok
+
+theorem leaf630_47_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(288288,352800),(268128,352800),(246960,299880)] 299880 :=
+  verify_safe leaf630_47_ok
+
+theorem leaf630_48_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(299880,352800),(299880,352800),(299880,352800)] 246960 :=
+  verify_safe leaf630_48_ok
+
+theorem leaf630_49_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(299880,352800),(299880,352800),(299880,352800),(246960,310464)] 310464 :=
+  verify_safe leaf630_49_ok
+
+theorem leaf630_50_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(310464,352800),(310464,352800),(310464,352800),(310464,352800)] 352800 :=
+  verify_safe leaf630_50_ok
+
+theorem leaf630_51_safe : Safe (rule630 table630) [(387744,420000),(387744,420000),(272160,352800)] 352800 :=
+  verify_safe leaf630_51_ok
+
+theorem leaf630_52_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000)] 252000 :=
+  verify_safe leaf630_52_ok
+
+theorem leaf630_53_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(252000,285600)] 285600 :=
+  verify_safe leaf630_53_ok
+
+theorem leaf630_54_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,393120)] 235872 :=
+  verify_safe leaf630_54_ok
+
+theorem leaf630_55_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,393120),(235872,267322)] 267322 :=
+  verify_safe leaf630_55_ok
+
+theorem leaf630_56_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,307104),(267322,307104)] 307104 :=
+  verify_safe leaf630_56_ok
+
+theorem leaf630_57_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(267322,292482)] 292482 :=
+  verify_safe leaf630_57_ok
+
+theorem leaf630_58_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120)] 235872 :=
+  verify_safe leaf630_58_ok
+
+theorem leaf630_59_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120),(235872,261032)] 261032 :=
+  verify_safe leaf630_59_ok
+
+theorem leaf630_60_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,324307),(292482,324307),(261032,324307)] 324307 :=
+  verify_safe leaf630_60_ok
+
+theorem leaf630_61_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(324307,393120),(292482,312610),(261032,312610)] 312610 :=
+  verify_safe leaf630_61_ok
+
+theorem leaf630_62_safe : Safe (rule630 table630) [(366240,420000),(352800,379680),(352800,379680),(324307,379680),(312610,379680),(261032,361670)] 361670 :=
+  verify_safe leaf630_62_ok
+
+theorem leaf630_63_safe : Safe (rule630 table630) [(379680,420000),(379680,420000),(352800,420000),(324307,393120),(312610,393120),(261032,281160)] 281160 :=
+  verify_safe leaf630_63_ok
+
+theorem leaf630_64_safe : Safe (rule630 table630) [(379680,420000),(379680,420000),(352800,420000),(324307,338070),(312610,338070),(281160,338070)] 338070 :=
+  verify_safe leaf630_64_ok
+
+theorem leaf630_65_safe : Safe (rule630 table630) [(379680,420000),(379680,420000),(352800,420000),(338070,393120),(312610,393120),(281160,361670)] 361670 :=
+  verify_safe leaf630_65_ok
+
+theorem leaf630_66_safe : Safe (rule630 table630) [(366240,420000),(361670,420000),(361670,420000),(361670,393120),(361670,393120),(361670,393120)] 393120 :=
+  verify_safe leaf630_66_ok
+
+theorem leaf630_67_safe : Safe (rule630 table630) [(393120,420000),(393120,420000),(393120,420000),(393120,420000)] 420000 :=
+  verify_safe leaf630_67_ok
+
+theorem leaf630_68_safe : Safe (rule630 table630) [(420000,441000)] 294000 :=
+  verify_safe leaf630_68_ok
+
+theorem leaf630_69_safe : Safe (rule630 table630) [(441000,490000)] 294000 :=
+  verify_safe leaf630_69_ok
+
+theorem leaf630_70_safe : Safe (rule630 table630) [(420000,490000),(294000,313600)] 313600 :=
+  verify_safe leaf630_70_ok
+
+theorem leaf630_71_safe : Safe (rule630 table630) [(420000,490000),(313600,392000)] 166600 :=
+  verify_safe leaf630_71_ok
+
+theorem leaf630_72_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(166600,283220)] 283220 :=
+  verify_safe leaf630_72_ok
+
+theorem leaf630_73_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(283220,333200)] 299880 :=
+  verify_safe leaf630_73_ok
+
+theorem leaf630_74_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(283220,333200),(299880,333200)] 333200 :=
+  verify_safe leaf630_74_ok
+
+theorem leaf630_75_safe : Safe (rule630 table630) [(420000,490000),(313600,329280),(333200,329280)] 329280 :=
+  verify_safe leaf630_75_ok
+
+theorem leaf630_76_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000)] 294000 :=
+  verify_safe leaf630_76_ok
+
+theorem leaf630_77_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(294000,313600)] 313600 :=
+  verify_safe leaf630_77_ok
+
+theorem leaf630_78_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000)] 196000 :=
+  verify_safe leaf630_78_ok
+
+theorem leaf630_79_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(196000,235200)] 235200 :=
+  verify_safe leaf630_79_ok
+
+theorem leaf630_80_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(235200,266560)] 266560 :=
+  verify_safe leaf630_80_ok
+
+theorem leaf630_81_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(266560,291648)] 291648 :=
+  verify_safe leaf630_81_ok
+
+theorem leaf630_82_safe : Safe (rule630 table630) [(420000,490000),(329280,341824),(333200,341824),(313600,341824),(291648,341824)] 341824 :=
+  verify_safe leaf630_82_ok
+
+theorem leaf630_83_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(313600,329280),(291648,329280)] 329280 :=
+  verify_safe leaf630_83_ok
+
+theorem leaf630_84_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(291648,307704)] 307704 :=
+  verify_safe leaf630_84_ok
+
+theorem leaf630_85_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930)] 185965 :=
+  verify_safe leaf630_85_ok
+
+theorem leaf630_86_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(185965,223158)] 223158 :=
+  verify_safe leaf630_86_ok
+
+theorem leaf630_87_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(223158,252912)] 252912 :=
+  verify_safe leaf630_87_ok
+
+theorem leaf630_88_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(252912,276716)] 276716 :=
+  verify_safe leaf630_88_ok
+
+theorem leaf630_89_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,344960),(329280,344960),(307704,344960),(276716,344960)] 344960 :=
+  verify_safe leaf630_89_ok
+
+theorem leaf630_90_safe : Safe (rule630 table630) [(420000,490000),(344960,392000),(344960,392000),(329280,392000),(307704,371930),(276716,295759)] 295759 :=
+  verify_safe leaf630_90_ok
+
+theorem leaf630_91_safe : Safe (rule630 table630) [(420000,490000),(344960,392000),(344960,392000),(329280,392000),(307704,371930),(295759,371930)] 371930 :=
+  verify_safe leaf630_91_ok
+
+theorem leaf630_92_safe : Safe (rule630 table630) [(420000,490000),(371930,392000),(371930,392000),(371930,392000),(371930,392000)] 392000 :=
+  verify_safe leaf630_92_ok
+
+theorem leaf630_93_safe : Safe (rule630 table630) [(420000,490000),(392000,490000)] 245000 :=
+  verify_safe leaf630_93_ok
+
+theorem leaf630_94_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(245000,294000)] 294000 :=
+  verify_safe leaf630_94_ok
+
+theorem leaf630_95_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800)] 211680 :=
+  verify_safe leaf630_95_ok
+
+theorem leaf630_96_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(211680,254016)] 254016 :=
+  verify_safe leaf630_96_ok
+
+theorem leaf630_97_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(254016,283651)] 283651 :=
+  verify_safe leaf630_97_ok
+
+theorem leaf630_98_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(283651,318226)] 318226 :=
+  verify_safe leaf630_98_ok
+
+theorem leaf630_99_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(318226,352800),(318226,352800)] 352800 :=
+  verify_safe leaf630_99_ok
+
+theorem leaf630_100_safe : Safe (rule630 table630) [(454720,490000),(454720,470400),(294000,352800)] 352800 :=
+  verify_safe leaf630_100_ok
+
+theorem leaf630_101_safe : Safe (rule630 table630) [(470400,490000),(470400,490000),(294000,352800)] 352800 :=
+  verify_safe leaf630_101_ok
+
+theorem leaf630_102_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680)] 256838 :=
+  verify_safe leaf630_102_ok
+
+theorem leaf630_103_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(256838,289860)] 289860 :=
+  verify_safe leaf630_103_ok
+
+theorem leaf630_104_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(289860,305270)] 305270 :=
+  verify_safe leaf630_104_ok
+
+theorem leaf630_105_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912)] 220147 :=
+  verify_safe leaf630_105_ok
+
+theorem leaf630_106_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(220147,249500)] 249500 :=
+  verify_safe leaf630_106_ok
+
+theorem leaf630_107_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(249500,272982)] 272982 :=
+  verify_safe leaf630_107_ok
+
+theorem leaf630_108_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(272982,291768)] 291768 :=
+  verify_safe leaf630_108_ok
+
+theorem leaf630_109_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,317598),(291768,317598)] 317598 :=
+  verify_safe leaf630_109_ok
+
+theorem leaf630_110_safe : Safe (rule630 table630) [(420000,441000),(392000,441000),(352800,407680),(317598,366912),(291768,366912)] 366912 :=
+  verify_safe leaf630_110_ok
+
+theorem leaf630_111_safe : Safe (rule630 table630) [(441000,490000),(392000,441000),(352800,407680),(317598,366912),(291768,366912)] 366912 :=
+  verify_safe leaf630_111_ok
+
+theorem leaf630_112_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(366912,407680)] 346528 :=
+  verify_safe leaf630_112_ok
+
+theorem leaf630_113_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(366912,407680),(346528,407680)] 407680 :=
+  verify_safe leaf630_113_ok
+
+theorem leaf630_114_safe : Safe (rule630 table630) [(441000,490000),(441000,490000),(352800,407680)] 346528 :=
+  verify_safe leaf630_114_ok
+
+theorem leaf630_115_safe : Safe (rule630 table630) [(441000,490000),(441000,490000),(352800,407680),(346528,370989)] 370989 :=
+  verify_safe leaf630_115_ok
+
+theorem leaf630_116_safe : Safe (rule630 table630) [(441000,490000),(441000,490000),(370989,407680),(370989,407680)] 407680 :=
+  verify_safe leaf630_116_ok
+
+theorem leaf630_117_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000)] 245000 :=
+  verify_safe leaf630_117_ok
+
+theorem leaf630_118_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(245000,294000)] 294000 :=
+  verify_safe leaf630_118_ok
+
+theorem leaf630_119_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(294000,352800)] 352800 :=
+  verify_safe leaf630_119_ok
+
+theorem leaf630_120_safe : Safe (rule630 table630) [(420000,490000),(407680,432376),(407680,432376),(352800,432376)] 302663 :=
+  verify_safe leaf630_120_ok
+
+theorem leaf630_121_safe : Safe (rule630 table630) [(420000,490000),(407680,432376),(407680,432376),(352800,432376),(302663,406433)] 406433 :=
+  verify_safe leaf630_121_ok
+
+theorem leaf630_122_safe : Safe (rule630 table630) [(420000,490000),(407680,432376),(407680,432376),(406433,432376),(406433,432376)] 432376 :=
+  verify_safe leaf630_122_ok
+
+theorem leaf630_123_safe : Safe (rule630 table630) [(432376,490000),(432376,490000),(407680,490000),(352800,374752)] 374752 :=
+  verify_safe leaf630_123_ok
+
+theorem leaf630_124_safe : Safe (rule630 table630) [(432376,443901),(432376,443901),(407680,443901),(374752,443901)] 443901 :=
+  verify_safe leaf630_124_ok
+
+theorem leaf630_125_safe : Safe (rule630 table630) [(443901,490000),(432376,461188),(407680,461188),(374752,409875)] 348394 :=
+  verify_safe leaf630_125_ok
+
+theorem leaf630_126_safe : Safe (rule630 table630) [(461188,490000),(461188,490000),(407680,473536),(374752,409875)] 348394 :=
+  verify_safe leaf630_126_ok
+
+theorem leaf630_127_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(407680,473536),(374752,409875),(348394,409875)] 409875 :=
+  verify_safe leaf630_127_ok
+
+theorem leaf630_128_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,422607),(409875,422607)] 323792 :=
+  verify_safe leaf630_128_ok
+
+theorem leaf630_129_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560)] 161896 :=
+  verify_safe leaf630_129_ok
+
+theorem leaf630_130_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(161896,194275)] 194275 :=
+  verify_safe leaf630_130_ok
+
+theorem leaf630_131_safe : Safe (rule630 table630) [(443901,453121),(432376,453121),(422607,453121),(409875,453121),(194275,297889)] 297889 :=
+  verify_safe leaf630_131_ok
+
+theorem leaf630_132_safe : Safe (rule630 table630) [(453121,490000),(432376,478475),(422607,463350),(409875,462560),(194275,214998)] 214998 :=
+  verify_safe leaf630_132_ok
+
+theorem leaf630_133_safe : Safe (rule630 table630) [(453121,490000),(432376,441596),(422607,441596),(409875,441596),(214998,297889)] 297889 :=
+  verify_safe leaf630_133_ok
+
+theorem leaf630_134_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(422607,430756),(409875,430756),(214998,297889)] 297889 :=
+  verify_safe leaf630_134_ok
+
+theorem leaf630_135_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889)] 148944 :=
+  verify_safe leaf630_135_ok
+
+theorem leaf630_136_safe : Safe (rule630 table630) [(453121,460497),(441596,460497),(430756,460497),(409875,452023),(214998,297889),(148944,244269)] 244269 :=
+  verify_safe leaf630_136_ok
+
+theorem leaf630_137_safe : Safe (rule630 table630) [(460497,490000),(441596,448972),(430756,448972),(409875,448972),(214998,297889),(148944,244269)] 244269 :=
+  verify_safe leaf630_137_ok
+
+theorem leaf630_138_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(430756,437275),(409875,437275),(214998,297889),(148944,244269)] 244269 :=
+  verify_safe leaf630_138_ok
+
+theorem leaf630_139_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(409875,426734),(214998,297889),(148944,244269)] 244269 :=
+  verify_safe leaf630_139_ok
+
+theorem leaf630_140_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(214998,297889),(148944,168009)] 168009 :=
+  verify_safe leaf630_140_ok
+
+theorem leaf630_141_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(214998,231576),(168009,231576)] 231576 :=
+  verify_safe leaf630_141_ok
+
+theorem leaf630_142_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(231576,297889),(168009,229017)] 229017 :=
+  verify_safe leaf630_142_ok
+
+theorem leaf630_143_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(231576,297889),(229017,244269)] 244269 :=
+  verify_safe leaf630_143_ok
+
+theorem leaf630_144_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(244269,297889),(244269,268100)] 268100 :=
+  verify_safe leaf630_144_ok
+
+theorem leaf630_145_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(268100,297889),(268100,297889)] 297889 :=
+  verify_safe leaf630_145_ok
+
+theorem leaf630_146_safe : Safe (rule630 table630) [(453121,490000),(452023,478475),(452023,463350),(452023,462560),(214998,297889)] 297889 :=
+  verify_safe leaf630_146_ok
+
+theorem leaf630_147_safe : Safe (rule630 table630) [(443901,490000),(432376,478475),(422607,463350),(409875,462560),(297889,323792)] 323792 :=
+  verify_safe leaf630_147_ok
+
+theorem leaf630_148_safe : Safe (rule630 table630) [(463350,490000),(463350,478475),(463350,473536),(409875,462560),(194275,323792)] 323792 :=
+  verify_safe leaf630_148_ok
+
+theorem leaf630_149_safe : Safe (rule630 table630) [(478475,490000),(478475,490000),(422607,473536),(409875,462560),(194275,323792)] 323792 :=
+  verify_safe leaf630_149_ok
+
+theorem leaf630_150_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,422607),(409875,422607),(323792,393176)] 393176 :=
+  verify_safe leaf630_150_ok
+
+theorem leaf630_151_safe : Safe (rule630 table630) [(443901,490000),(432376,455426),(422607,455426),(409875,455426),(323792,393176)] 393176 :=
+  verify_safe leaf630_151_ok
+
+theorem leaf630_152_safe : Safe (rule630 table630) [(455426,490000),(455426,490000),(422607,473536),(409875,462560),(323792,393176)] 393176 :=
+  verify_safe leaf630_152_ok
+
+theorem leaf630_153_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,422607),(409875,422607),(393176,422607)] 422607 :=
+  verify_safe leaf630_153_ok
+
+theorem leaf630_154_safe : Safe (rule630 table630) [(443901,490000),(432376,455426),(422607,455426),(409875,455426),(393176,420930)] 384690 :=
+  verify_safe leaf630_154_ok
+
+theorem leaf630_155_safe : Safe (rule630 table630) [(443901,490000),(432376,455426),(422607,455426),(420930,455426),(420930,448683)] 384690 :=
+  verify_safe leaf630_155_ok
+
+theorem leaf630_156_safe : Safe (rule630 table630) [(455426,490000),(455426,490000),(422607,473536),(409875,436218),(393176,436218)] 384690 :=
+  verify_safe leaf630_156_ok
+
+theorem leaf630_157_safe : Safe (rule630 table630) [(455426,490000),(455426,490000),(436218,473536),(436218,462560),(393176,448683)] 384690 :=
+  verify_safe leaf630_157_ok
+
+theorem leaf630_158_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683),(384690,404937)] 404937 :=
+  verify_safe leaf630_158_ok
+
+theorem leaf630_159_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683),(404937,426249)] 426249 :=
+  verify_safe leaf630_159_ok
+
+theorem leaf630_160_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683),(426249,448683)] 448683 :=
+  verify_safe leaf630_160_ok
+
+theorem leaf630_161_safe : Safe (rule630 table630) [(448683,490000),(448683,490000),(448683,473536),(448683,462560),(448683,462560)] 462560 :=
+  verify_safe leaf630_161_ok
+
+theorem leaf630_162_safe : Safe (rule630 table630) [(473536,490000),(473536,490000),(473536,490000),(374752,462560)] 462560 :=
+  verify_safe leaf630_162_ok
+
+theorem leaf630_163_safe : Safe (rule630 table630) [(462560,490000),(462560,490000),(462560,490000),(462560,490000)] 490000 :=
+  verify_safe leaf630_163_ok
+
+theorem leaf630_164_safe : Safe (rule630 table630) [(490000,560000)] 280000 :=
+  verify_safe leaf630_164_ok
+
+theorem leaf630_165_safe : Safe (rule630 table630) [(490000,560000),(280000,336000)] 336000 :=
+  verify_safe leaf630_165_ok
+
+theorem leaf630_166_safe : Safe (rule630 table630) [(490000,532000),(336000,380800)] 323680 :=
+  verify_safe leaf630_166_ok
+
+theorem leaf630_167_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800)] 304640 :=
+  verify_safe leaf630_167_ok
+
+theorem leaf630_168_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800),(304640,319872)] 319872 :=
+  verify_safe leaf630_168_ok
+
+theorem leaf630_169_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800),(319872,380800)] 285600 :=
+  verify_safe leaf630_169_ok
+
+theorem leaf630_170_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800),(319872,380800),(285600,380800)] 380800 :=
+  verify_safe leaf630_170_ok
+
+theorem leaf630_171_safe : Safe (rule630 table630) [(532000,560000),(336000,380800)] 380800 :=
+  verify_safe leaf630_171_ok
+
+theorem leaf630_172_safe : Safe (rule630 table630) [(490000,532000),(380800,409472)] 313246 :=
+  verify_safe leaf630_172_ok
+
+theorem leaf630_173_safe : Safe (rule630 table630) [(490000,532000),(380800,409472),(313246,368525)] 368525 :=
+  verify_safe leaf630_173_ok
+
+theorem leaf630_174_safe : Safe (rule630 table630) [(532000,560000),(380800,409472)] 368525 :=
+  verify_safe leaf630_174_ok
+
+theorem leaf630_175_safe : Safe (rule630 table630) [(490000,532000),(380800,409472),(368525,409472)] 348051 :=
+  verify_safe leaf630_175_ok
+
+theorem leaf630_176_safe : Safe (rule630 table630) [(490000,532000),(380800,409472),(368525,409472),(348051,409472)] 409472 :=
+  verify_safe leaf630_176_ok
+
+theorem leaf630_177_safe : Safe (rule630 table630) [(532000,560000),(380800,409472),(368525,409472)] 409472 :=
+  verify_safe leaf630_177_ok
+
+theorem leaf630_178_safe : Safe (rule630 table630) [(490000,560000),(409472,524160)] 262080 :=
+  verify_safe leaf630_178_ok
+
+theorem leaf630_179_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(262080,314496)] 314496 :=
+  verify_safe leaf630_179_ok
+
+theorem leaf630_180_safe : Safe (rule630 table630) [(490000,532000),(409472,466816),(314496,348042)] 348042 :=
+  verify_safe leaf630_180_ok
+
+theorem leaf630_181_safe : Safe (rule630 table630) [(532000,560000),(409472,466816),(314496,348042)] 348042 :=
+  verify_safe leaf630_181_ok
+
+theorem leaf630_182_safe : Safe (rule630 table630) [(490000,504000),(466816,504000),(314496,348042)] 348042 :=
+  verify_safe leaf630_182_ok
+
+theorem leaf630_183_safe : Safe (rule630 table630) [(504000,532000),(466816,524160),(314496,348042)] 348042 :=
+  verify_safe leaf630_183_ok
+
+theorem leaf630_184_safe : Safe (rule630 table630) [(532000,560000),(466816,524160),(314496,348042)] 348042 :=
+  verify_safe leaf630_184_ok
+
+theorem leaf630_185_safe : Safe (rule630 table630) [(490000,518000),(409472,466816),(348042,371797)] 371797 :=
+  verify_safe leaf630_185_ok
+
+theorem leaf630_186_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(348042,371797)] 371797 :=
+  verify_safe leaf630_186_ok
+
+theorem leaf630_187_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816)] 233408 :=
+  verify_safe leaf630_187_ok
+
+theorem leaf630_188_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816),(233408,280090)] 280090 :=
+  verify_safe leaf630_188_ok
+
+theorem leaf630_189_safe : Safe (rule630 table630) [(490000,518000),(409472,466816),(371797,419306),(280090,354780)] 354780 :=
+  verify_safe leaf630_189_ok
+
+theorem leaf630_190_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(371797,419306),(280090,354780)] 354780 :=
+  verify_safe leaf630_190_ok
+
+theorem leaf630_191_safe : Safe (rule630 table630) [(490000,560000),(419306,466816),(419306,466816),(280090,354780)] 354780 :=
+  verify_safe leaf630_191_ok
+
+theorem leaf630_192_safe : Safe (rule630 table630) [(490000,518000),(409472,466816),(371797,419306),(354780,393496)] 393496 :=
+  verify_safe leaf630_192_ok
+
+theorem leaf630_193_safe : Safe (rule630 table630) [(490000,518000),(409472,466816),(393496,419306),(393496,419306)] 419306 :=
+  verify_safe leaf630_193_ok
+
+theorem leaf630_194_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(371797,419306),(354780,387043)] 387043 :=
+  verify_safe leaf630_194_ok
+
+theorem leaf630_195_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(387043,419306),(387043,419306)] 314480 :=
+  verify_safe leaf630_195_ok
+
+theorem leaf630_196_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(387043,419306),(387043,419306),(314480,419306)] 419306 :=
+  verify_safe leaf630_196_ok
+
+theorem leaf630_197_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(354780,377187)] 377187 :=
+  verify_safe leaf630_197_ok
+
+theorem leaf630_198_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(377187,413039)] 351083 :=
+  verify_safe leaf630_198_ok
+
+theorem leaf630_199_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(377187,413039),(351083,413039)] 413039 :=
+  verify_safe leaf630_199_ok
+
+theorem leaf630_200_safe : Safe (rule630 table630) [(490000,518000),(419306,428808),(419306,428808),(413039,428808)] 428808 :=
+  verify_safe leaf630_200_ok
+
+theorem leaf630_201_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,438310),(413039,438310)] 321112 :=
+  verify_safe leaf630_201_ok
+
+theorem leaf630_202_safe : Safe (rule630 table630) [(490000,518000),(438310,466816),(438310,466816),(413039,428097)] 305056 :=
+  verify_safe leaf630_202_ok
+
+theorem leaf630_203_safe : Safe (rule630 table630) [(490000,518000),(438310,449712),(438310,449712),(428097,449712)] 305056 :=
+  verify_safe leaf630_203_ok
+
+theorem leaf630_204_safe : Safe (rule630 table630) [(490000,518000),(449712,466816),(438310,466816),(428097,450683)] 305056 :=
+  verify_safe leaf630_204_ok
+
+theorem leaf630_205_safe : Safe (rule630 table630) [(490000,518000),(438310,466816),(438310,466816),(413039,450683),(305056,321112)] 321112 :=
+  verify_safe leaf630_205_ok
+
+theorem leaf630_206_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,466816),(413039,450683),(321112,428149)] 428149 :=
+  verify_safe leaf630_206_ok
+
+theorem leaf630_207_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,466816),(413039,450683),(428149,450683)] 450683 :=
+  verify_safe leaf630_207_ok
+
+theorem leaf630_208_safe : Safe (rule630 table630) [(490000,518000),(450683,466816),(450683,466816),(450683,466816)] 466816 :=
+  verify_safe leaf630_208_ok
+
+theorem leaf630_209_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(354780,390632)] 292974 :=
+  verify_safe leaf630_209_ok
+
+theorem leaf630_210_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(354780,390632),(292974,390632)] 390632 :=
+  verify_safe leaf630_210_ok
+
+theorem leaf630_211_safe : Safe (rule630 table630) [(518000,560000),(419306,428808),(419306,428808),(390632,428808)] 343876 :=
+  verify_safe leaf630_211_ok
+
+theorem leaf630_212_safe : Safe (rule630 table630) [(518000,560000),(428808,466816),(419306,466816),(390632,444409)] 171938 :=
+  verify_safe leaf630_212_ok
+
+theorem leaf630_213_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,466816),(390632,444409),(171938,199448)] 199448 :=
+  verify_safe leaf630_213_ok
+
+theorem leaf630_214_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,466816),(390632,417520),(199448,309488)] 309488 :=
+  verify_safe leaf630_214_ok
+
+theorem leaf630_215_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,433559),(417520,433559),(199448,309488)] 309488 :=
+  verify_safe leaf630_215_ok
+
+theorem leaf630_216_safe : Safe (rule630 table630) [(518000,534800),(433559,466816),(433559,466816),(417520,444409),(199448,309488)] 309488 :=
+  verify_safe leaf630_216_ok
+
+theorem leaf630_217_safe : Safe (rule630 table630) [(534800,560000),(428808,466816),(419306,466816),(390632,444409),(171938,309488)] 309488 :=
+  verify_safe leaf630_217_ok
+
+theorem leaf630_218_safe : Safe (rule630 table630) [(518000,560000),(428808,466816),(419306,466816),(390632,444409),(309488,343876)] 343876 :=
+  verify_safe leaf630_218_ok
+
+theorem leaf630_219_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409),(343876,361975)] 361975 :=
+  verify_safe leaf630_219_ok
+
+theorem leaf630_220_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409),(361975,381026)] 381026 :=
+  verify_safe leaf630_220_ok
+
+theorem leaf630_221_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409),(381026,401080)] 401080 :=
+  verify_safe leaf630_221_ok
+
+theorem leaf630_222_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409),(401080,422189)] 422189 :=
+  verify_safe leaf630_222_ok
+
+theorem leaf630_223_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409),(422189,444409)] 444409 :=
+  verify_safe leaf630_223_ok
+
+theorem leaf630_224_safe : Safe (rule630 table630) [(518000,560000),(444409,466816),(444409,466816),(444409,466816)] 466816 :=
+  verify_safe leaf630_224_ok
+
+theorem leaf630_225_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(348042,482227)] 241114 :=
+  verify_safe leaf630_225_ok
+
+theorem leaf630_226_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(348042,415134),(241114,356848)] 356848 :=
+  verify_safe leaf630_226_ok
+
+theorem leaf630_227_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(415134,482227),(241114,356848)] 356848 :=
+  verify_safe leaf630_227_ok
+
+theorem leaf630_228_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(348042,401716),(241114,275834)] 275834 :=
+  verify_safe leaf630_228_ok
+
+theorem leaf630_229_safe : Safe (rule630 table630) [(518000,560000),(466816,495488),(348042,401716),(275834,356848)] 356848 :=
+  verify_safe leaf630_229_ok
+
+theorem leaf630_230_safe : Safe (rule630 table630) [(518000,560000),(495488,524160),(348042,401716),(275834,292037)] 292037 :=
+  verify_safe leaf630_230_ok
+
+theorem leaf630_231_safe : Safe (rule630 table630) [(518000,539000),(495488,524160),(348042,401716),(292037,356848)] 356848 :=
+  verify_safe leaf630_231_ok
+
+theorem leaf630_232_safe : Safe (rule630 table630) [(539000,560000),(495488,524160),(348042,401716),(292037,356848)] 356848 :=
+  verify_safe leaf630_232_ok
+
+theorem leaf630_233_safe : Safe (rule630 table630) [(518000,560000),(466816,489754),(401716,482227),(241114,356848)] 356848 :=
+  verify_safe leaf630_233_ok
+
+theorem leaf630_234_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(401716,482227),(241114,264261)] 264261 :=
+  verify_safe leaf630_234_ok
+
+theorem leaf630_235_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(401716,482227),(264261,356848)] 356848 :=
+  verify_safe leaf630_235_ok
+
+theorem leaf630_236_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(356848,386939),(356848,386939)] 386939 :=
+  verify_safe leaf630_236_ok
+
+theorem leaf630_237_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(386939,407000),(356848,407000)] 407000 :=
+  verify_safe leaf630_237_ok
+
+theorem leaf630_238_safe : Safe (rule630 table630) [(518000,560000),(466816,489754),(356848,407000),(356848,407000)] 407000 :=
+  verify_safe leaf630_238_ok
+
+theorem leaf630_239_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(356848,407000),(356848,381924)] 381924 :=
+  verify_safe leaf630_239_ok
+
+theorem leaf630_240_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(381924,407000),(381924,407000)] 407000 :=
+  verify_safe leaf630_240_ok
+
+theorem leaf630_241_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(407000,444614),(356848,387710)] 387710 :=
+  verify_safe leaf630_241_ok
+
+theorem leaf630_242_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(444614,482227),(356848,387710)] 387710 :=
+  verify_safe leaf630_242_ok
+
+theorem leaf630_243_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(407000,422045),(387710,422045)] 422045 :=
+  verify_safe leaf630_243_ok
+
+theorem leaf630_244_safe : Safe (rule630 table630) [(490000,518000),(466816,507763),(422045,482227),(387710,406228)] 318149 :=
+  verify_safe leaf630_244_ok
+
+theorem leaf630_245_safe : Safe (rule630 table630) [(490000,518000),(466816,499574),(422045,441303),(406228,434004)] 318149 :=
+  verify_safe leaf630_245_ok
+
+theorem leaf630_246_safe : Safe (rule630 table630) [(490000,518000),(466816,499574),(441303,470191),(406228,434004)] 318149 :=
+  verify_safe leaf630_246_ok
+
+theorem leaf630_247_safe : Safe (rule630 table630) [(499574,518000),(499574,507763),(422045,470191),(406228,434004)] 318149 :=
+  verify_safe leaf630_247_ok
+
+theorem leaf630_248_safe : Safe (rule630 table630) [(490000,518000),(470191,507763),(470191,482227),(406228,434004)] 318149 :=
+  verify_safe leaf630_248_ok
+
+theorem leaf630_249_safe : Safe (rule630 table630) [(507763,518000),(507763,518000),(422045,482227),(387710,434004)] 318149 :=
+  verify_safe leaf630_249_ok
+
+theorem leaf630_250_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004),(318149,334894)] 334894 :=
+  verify_safe leaf630_250_ok
+
+theorem leaf630_251_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004),(334894,372105)] 372105 :=
+  verify_safe leaf630_251_ok
+
+theorem leaf630_252_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004),(372105,391689)] 391689 :=
+  verify_safe leaf630_252_ok
+
+theorem leaf630_253_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004),(391689,412304)] 412304 :=
+  verify_safe leaf630_253_ok
+
+theorem leaf630_254_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004),(412304,434004)] 434004 :=
+  verify_safe leaf630_254_ok
+
+theorem leaf630_255_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,437091),(356848,387710)] 387710 :=
+  verify_safe leaf630_255_ok
+
+theorem leaf630_256_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(437091,482227),(356848,387710)] 387710 :=
+  verify_safe leaf630_256_ok
+
+theorem leaf630_257_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,431073),(387710,431073)] 431073 :=
+  verify_safe leaf630_257_ok
+
+theorem leaf630_258_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(431073,467182),(387710,434004)] 434004 :=
+  verify_safe leaf630_258_ok
+
+theorem leaf630_259_safe : Safe (rule630 table630) [(518000,560000),(467182,524160),(467182,482227),(387710,434004)] 434004 :=
+  verify_safe leaf630_259_ok
+
+theorem leaf630_260_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(434004,482227),(434004,482227)] 482227 :=
+  verify_safe leaf630_260_ok
+
+theorem leaf630_261_safe : Safe (rule630 table630) [(490000,560000),(482227,524160),(482227,524160)] 353808 :=
+  verify_safe leaf630_261_ok
+
+theorem leaf630_262_safe : Safe (rule630 table630) [(490000,560000),(482227,524160),(482227,524160),(353808,393120)] 393120 :=
+  verify_safe leaf630_262_ok
+
+theorem leaf630_263_safe : Safe (rule630 table630) [(490000,560000),(482227,524160),(482227,524160),(393120,524160)] 524160 :=
+  verify_safe leaf630_263_ok
+
+theorem leaf630_264_safe : Safe (rule630 table630) [(524160,545664),(524160,545664)] 353780 :=
+  verify_safe leaf630_264_ok
+
+theorem leaf630_265_safe : Safe (rule630 table630) [(545664,560000),(524160,560000)] 353780 :=
+  verify_safe leaf630_265_ok
+
+theorem leaf630_266_safe : Safe (rule630 table630) [(524160,538496),(524160,538496),(353780,414428)] 352264 :=
+  verify_safe leaf630_266_ok
+
+theorem leaf630_267_safe : Safe (rule630 table630) [(538496,560000),(524160,560000),(353780,390169)] 352264 :=
+  verify_safe leaf630_267_ok
+
+theorem leaf630_268_safe : Safe (rule630 table630) [(538496,560000),(524160,560000),(390169,414428)] 352264 :=
+  verify_safe leaf630_268_ok
+
+theorem leaf630_269_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,414428),(352264,414428)] 414428 :=
+  verify_safe leaf630_269_ok
+
+theorem leaf630_270_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(414428,475076)] 451322 :=
+  verify_safe leaf630_270_ok
+
+theorem leaf630_271_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,475076),(451322,475076)] 475076 :=
+  verify_safe leaf630_271_ok
+
+theorem leaf630_272_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(475076,505400)] 505400 :=
+  verify_safe leaf630_272_ok
+
+theorem leaf630_273_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(505400,532000)] 532000 :=
+  verify_safe leaf630_273_ok
+
+theorem leaf630_274_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(532000,560000)] 560000 :=
+  verify_safe leaf630_274_ok
+
+theorem leaf630_275_safe : Safe (rule630 table630) [(560000,608000)] 264860 :=
+  verify_safe leaf630_275_ok
+
+theorem leaf630_276_safe : Safe (rule630 table630) [(560000,608000),(264860,370804)] 370804 :=
+  verify_safe leaf630_276_ok
+
+theorem leaf630_277_safe : Safe (rule630 table630) [(560000,608000),(370804,434370)] 217185 :=
+  verify_safe leaf630_277_ok
+
+theorem leaf630_278_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(217185,260622)] 260622 :=
+  verify_safe leaf630_278_ok
+
+theorem leaf630_279_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(260622,333596)] 333596 :=
+  verify_safe leaf630_279_ok
+
+theorem leaf630_280_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(333596,364871)] 364871 :=
+  verify_safe leaf630_280_ok
+
+theorem leaf630_281_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370)] 217185 :=
+  verify_safe leaf630_281_ok
+
+theorem leaf630_282_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370),(217185,325778)] 325778 :=
+  verify_safe leaf630_282_ok
+
+theorem leaf630_283_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370),(325778,380074)] 380074 :=
+  verify_safe leaf630_283_ok
+
+theorem leaf630_284_safe : Safe (rule630 table630) [(560000,608000),(380074,434370),(380074,434370),(380074,434370)] 434370 :=
+  verify_safe leaf630_284_ok
+
+theorem leaf630_285_safe : Safe (rule630 table630) [(560000,608000),(434370,462975)] 231488 :=
+  verify_safe leaf630_285_ok
+
+theorem leaf630_286_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(231488,277785)] 277785 :=
+  verify_safe leaf630_286_ok
+
+theorem leaf630_287_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(277785,351861)] 351861 :=
+  verify_safe leaf630_287_ok
+
+theorem leaf630_288_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(351861,396307)] 336861 :=
+  verify_safe leaf630_288_ok
+
+theorem leaf630_289_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(351861,396307),(336861,396307)] 396307 :=
+  verify_safe leaf630_289_ok
+
+theorem leaf630_290_safe : Safe (rule630 table630) [(560000,574400),(434370,462975),(396307,462975)] 462975 :=
+  verify_safe leaf630_290_ok
+
+theorem leaf630_291_safe : Safe (rule630 table630) [(574400,587840),(434370,462975),(396307,462975)] 439826 :=
+  verify_safe leaf630_291_ok
+
+theorem leaf630_292_safe : Safe (rule630 table630) [(587840,608000),(434370,462975),(396307,462975)] 439826 :=
+  verify_safe leaf630_292_ok
+
+theorem leaf630_293_safe : Safe (rule630 table630) [(574400,608000),(434370,462975),(396307,462975),(439826,462975)] 462975 :=
+  verify_safe leaf630_293_ok
+
+theorem leaf630_294_safe : Safe (rule630 table630) [(560000,608000),(462975,529720)] 251617 :=
+  verify_safe leaf630_294_ok
+
+theorem leaf630_295_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(251617,327102)] 327102 :=
+  verify_safe leaf630_295_ok
+
+theorem leaf630_296_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555)] 238533 :=
+  verify_safe leaf630_296_ok
+
+theorem leaf630_297_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555),(238533,289420)] 289420 :=
+  verify_safe leaf630_297_ok
+
+theorem leaf630_298_safe : Safe (rule630 table630) [(560000,574400),(462975,489673),(327102,397555),(289420,365751)] 365751 :=
+  verify_safe leaf630_298_ok
+
+theorem leaf630_299_safe : Safe (rule630 table630) [(560000,574400),(489673,529720),(327102,397555),(289420,365751)] 365751 :=
+  verify_safe leaf630_299_ok
+
+theorem leaf630_300_safe : Safe (rule630 table630) [(574400,608000),(462975,489673),(327102,397555),(289420,312319)] 312319 :=
+  verify_safe leaf630_300_ok
+
+theorem leaf630_301_safe : Safe (rule630 table630) [(574400,608000),(462975,489673),(327102,348238),(312319,348238)] 348238 :=
+  verify_safe leaf630_301_ok
+
+theorem leaf630_302_safe : Safe (rule630 table630) [(574400,608000),(462975,489673),(348238,397555),(312319,365751)] 365751 :=
+  verify_safe leaf630_302_ok
+
+theorem leaf630_303_safe : Safe (rule630 table630) [(574400,591200),(489673,529720),(327102,397555),(289420,365751)] 365751 :=
+  verify_safe leaf630_303_ok
+
+theorem leaf630_304_safe : Safe (rule630 table630) [(591200,608000),(489673,529720),(327102,397555),(289420,365751)] 365751 :=
+  verify_safe leaf630_304_ok
+
+theorem leaf630_305_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(365751,397555),(365751,397555)] 397555 :=
+  verify_safe leaf630_305_ok
+
+theorem leaf630_306_safe : Safe (rule630 table630) [(560000,574400),(462975,496348),(397555,482098)] 345168 :=
+  verify_safe leaf630_306_ok
+
+theorem leaf630_307_safe : Safe (rule630 table630) [(560000,574400),(496348,529720),(397555,482098)] 345168 :=
+  verify_safe leaf630_307_ok
+
+theorem leaf630_308_safe : Safe (rule630 table630) [(560000,574400),(462975,529720),(397555,482098),(345168,431460)] 431460 :=
+  verify_safe leaf630_308_ok
+
+theorem leaf630_309_safe : Safe (rule630 table630) [(574400,587840),(462975,496348),(397555,482098)] 409887 :=
+  verify_safe leaf630_309_ok
+
+theorem leaf630_310_safe : Safe (rule630 table630) [(587840,608000),(462975,496348),(397555,422918)] 409887 :=
+  verify_safe leaf630_310_ok
+
+theorem leaf630_311_safe : Safe (rule630 table630) [(587840,608000),(462975,496348),(422918,482098)] 409887 :=
+  verify_safe leaf630_311_ok
+
+theorem leaf630_312_safe : Safe (rule630 table630) [(574400,608000),(462975,496348),(397555,482098),(409887,431460)] 431460 :=
+  verify_safe leaf630_312_ok
+
+theorem leaf630_313_safe : Safe (rule630 table630) [(574400,591200),(496348,529720),(397555,482098)] 431460 :=
+  verify_safe leaf630_313_ok
+
+theorem leaf630_314_safe : Safe (rule630 table630) [(591200,608000),(496348,529720),(397555,482098)] 431460 :=
+  verify_safe leaf630_314_ok
+
+theorem leaf630_315_safe : Safe (rule630 table630) [(560000,608000),(482098,529720),(482098,503234)] 431460 :=
+  verify_safe leaf630_315_ok
+
+theorem leaf630_316_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234),(431460,454168)] 454168 :=
+  verify_safe leaf630_316_ok
+
+theorem leaf630_317_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234),(454168,478072)] 478072 :=
+  verify_safe leaf630_317_ok
+
+theorem leaf630_318_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234),(478072,503234)] 503234 :=
+  verify_safe leaf630_318_ok
+
+theorem leaf630_319_safe : Safe (rule630 table630) [(560000,608000),(434370,529720),(503234,529720)] 529720 :=
+  verify_safe leaf630_319_ok
+
+theorem leaf630_320_safe : Safe (rule630 table630) [(608000,656000)] 315183 :=
+  verify_safe leaf630_320_ok
+
+theorem leaf630_321_safe : Safe (rule630 table630) [(608000,656000),(315183,358408)] 358408 :=
+  verify_safe leaf630_321_ok
+
+theorem leaf630_322_safe : Safe (rule630 table630) [(608000,656000),(358408,423246)] 296272 :=
+  verify_safe leaf630_322_ok
+
+theorem leaf630_323_safe : Safe (rule630 table630) [(608000,656000),(358408,423246),(296272,372456)] 372456 :=
+  verify_safe leaf630_323_ok
+
+theorem leaf630_324_safe : Safe (rule630 table630) [(608000,656000),(372456,423246),(372456,423246)] 423246 :=
+  verify_safe leaf630_324_ok
+
+theorem leaf630_325_safe : Safe (rule630 table630) [(608000,627200),(423246,450262)] 337696 :=
+  verify_safe leaf630_325_ok
+
+theorem leaf630_326_safe : Safe (rule630 table630) [(608000,627200),(423246,450262),(337696,393979)] 393979 :=
+  verify_safe leaf630_326_ok
+
+theorem leaf630_327_safe : Safe (rule630 table630) [(608000,627200),(423246,450262),(393979,450262)] 450262 :=
+  verify_safe leaf630_327_ok
+
+theorem leaf630_328_safe : Safe (rule630 table630) [(627200,656000),(423246,450262)] 315183 :=
+  verify_safe leaf630_328_ok
+
+theorem leaf630_329_safe : Safe (rule630 table630) [(627200,656000),(423246,450262),(315183,382722)] 382722 :=
+  verify_safe leaf630_329_ok
+
+theorem leaf630_330_safe : Safe (rule630 table630) [(627200,656000),(423246,450262),(382722,450262)] 450262 :=
+  verify_safe leaf630_330_ok
+
+theorem leaf630_331_safe : Safe (rule630 table630) [(608000,632000),(450262,489991)] 279295 :=
+  verify_safe leaf630_331_ok
+
+theorem leaf630_332_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(279295,316534)] 316534 :=
+  verify_safe leaf630_332_ok
+
+theorem leaf630_333_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(316534,331430)] 331430 :=
+  verify_safe leaf630_333_ok
+
+theorem leaf630_334_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(331430,391012)] 293259 :=
+  verify_safe leaf630_334_ok
+
+theorem leaf630_335_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(331430,391012),(293259,391012)] 391012 :=
+  verify_safe leaf630_335_ok
+
+theorem leaf630_336_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(391012,420804)] 420804 :=
+  verify_safe leaf630_336_ok
+
+theorem leaf630_337_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(420804,465491)] 465491 :=
+  verify_safe leaf630_337_ok
+
+theorem leaf630_338_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(465491,489991)] 489991 :=
+  verify_safe leaf630_338_ok
+
+theorem leaf630_339_safe : Safe (rule630 table630) [(608000,632000),(489991,529720)] 272501 :=
+  verify_safe leaf630_339_ok
+
+theorem leaf630_340_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(272501,308834)] 308834 :=
+  verify_safe leaf630_340_ok
+
+theorem leaf630_341_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(308834,381501)] 381501 :=
+  verify_safe leaf630_341_ok
+
+theorem leaf630_342_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(381501,410568)] 410568 :=
+  verify_safe leaf630_342_ok
+
+theorem leaf630_343_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(410568,454168)] 454168 :=
+  verify_safe leaf630_343_ok
+
+theorem leaf630_344_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(454168,478072)] 478072 :=
+  verify_safe leaf630_344_ok
+
+theorem leaf630_345_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(478072,503234)] 503234 :=
+  verify_safe leaf630_345_ok
+
+theorem leaf630_346_safe : Safe (rule630 table630) [(632000,656000),(450262,474099)] 427874 :=
+  verify_safe leaf630_346_ok
+
+theorem leaf630_347_safe : Safe (rule630 table630) [(632000,656000),(450262,474099),(427874,450394)] 450394 :=
+  verify_safe leaf630_347_ok
+
+theorem leaf630_348_safe : Safe (rule630 table630) [(632000,656000),(450262,474099),(450394,474099)] 474099 :=
+  verify_safe leaf630_348_ok
+
+theorem leaf630_349_safe : Safe (rule630 table630) [(632000,656000),(474099,529720)] 258876 :=
+  verify_safe leaf630_349_ok
+
+theorem leaf630_350_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(258876,293393)] 293393 :=
+  verify_safe leaf630_350_ok
+
+theorem leaf630_351_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(293393,362426)] 362426 :=
+  verify_safe leaf630_351_ok
+
+theorem leaf630_352_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(362426,431460)] 431460 :=
+  verify_safe leaf630_352_ok
+
+theorem leaf630_353_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(431460,454168)] 454168 :=
+  verify_safe leaf630_353_ok
+
+theorem leaf630_354_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(454168,478072)] 478072 :=
+  verify_safe leaf630_354_ok
+
+theorem leaf630_355_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(478072,503234)] 503234 :=
+  verify_safe leaf630_355_ok
+
+theorem leaf630_356_safe : Safe (rule630 table630) [(608000,656000),(450262,529720),(503234,529720)] 529720 :=
+  verify_safe leaf630_356_ok
+
+theorem leaf630_357_safe : Safe (rule630 table630) [(560000,579200),(529720,555894)] 357094 :=
+  verify_safe leaf630_357_ok
+
+theorem leaf630_358_safe : Safe (rule630 table630) [(560000,579200),(529720,555894),(357094,446367)] 446367 :=
+  verify_safe leaf630_358_ok
+
+theorem leaf630_359_safe : Safe (rule630 table630) [(579200,608000),(529720,555894)] 360442 :=
+  verify_safe leaf630_359_ok
+
+theorem leaf630_360_safe : Safe (rule630 table630) [(579200,608000),(529720,555894),(360442,424049)] 424049 :=
+  verify_safe leaf630_360_ok
+
+theorem leaf630_361_safe : Safe (rule630 table630) [(579200,608000),(529720,555894),(424049,446367)] 446367 :=
+  verify_safe leaf630_361_ok
+
+theorem leaf630_362_safe : Safe (rule630 table630) [(560000,584000),(555894,584000)] 446367 :=
+  verify_safe leaf630_362_ok
+
+theorem leaf630_363_safe : Safe (rule630 table630) [(584000,608000),(555894,571599)] 446367 :=
+  verify_safe leaf630_363_ok
+
+theorem leaf630_364_safe : Safe (rule630 table630) [(584000,608000),(571599,595156)] 446367 :=
+  verify_safe leaf630_364_ok
+
+theorem leaf630_365_safe : Safe (rule630 table630) [(608000,632000),(529720,548042)] 446367 :=
+  verify_safe leaf630_365_ok
+
+theorem leaf630_366_safe : Safe (rule630 table630) [(608000,632000),(548042,575525)] 424049 :=
+  verify_safe leaf630_366_ok
+
+theorem leaf630_367_safe : Safe (rule630 table630) [(608000,632000),(548042,575525),(424049,446367)] 446367 :=
+  verify_safe leaf630_367_ok
+
+theorem leaf630_368_safe : Safe (rule630 table630) [(632000,656000),(529720,575525)] 446367 :=
+  verify_safe leaf630_368_ok
+
+theorem leaf630_369_safe : Safe (rule630 table630) [(608000,656000),(575525,595156)] 446367 :=
+  verify_safe leaf630_369_ok
+
+theorem leaf630_370_safe : Safe (rule630 table630) [(560000,579200),(529720,579200),(446367,565398)] 565398 :=
+  verify_safe leaf630_370_ok
+
+theorem leaf630_371_safe : Safe (rule630 table630) [(579200,656000),(529720,595156),(446367,505882)] 505882 :=
+  verify_safe leaf630_371_ok
+
+theorem leaf630_372_safe : Safe (rule630 table630) [(579200,617600),(529720,549351),(505882,549351)] 537128 :=
+  verify_safe leaf630_372_ok
+
+theorem leaf630_373_safe : Safe (rule630 table630) [(579200,617600),(549351,595156),(505882,541592)] 322277 :=
+  verify_safe leaf630_373_ok
+
+theorem leaf630_374_safe : Safe (rule630 table630) [(579200,594560),(549351,567673),(541592,565398)] 322277 :=
+  verify_safe leaf630_374_ok
+
+theorem leaf630_375_safe : Safe (rule630 table630) [(594560,617600),(549351,567673),(541592,553495)] 161138 :=
+  verify_safe leaf630_375_ok
+
+theorem leaf630_376_safe : Safe (rule630 table630) [(594560,603776),(553495,567673),(553495,565398)] 161138 :=
+  verify_safe leaf630_376_ok
+
+theorem leaf630_377_safe : Safe (rule630 table630) [(603776,617600),(553495,567673),(553495,565398)] 161138 :=
+  verify_safe leaf630_377_ok
+
+theorem leaf630_378_safe : Safe (rule630 table630) [(594560,617600),(549351,567673),(541592,565398),(161138,322277)] 322277 :=
+  verify_safe leaf630_378_ok
+
+theorem leaf630_379_safe : Safe (rule630 table630) [(579200,591488),(567673,572436),(541592,565398)] 161138 :=
+  verify_safe leaf630_379_ok
+
+theorem leaf630_380_safe : Safe (rule630 table630) [(579200,591488),(572436,591488),(541592,546353)] 161138 :=
+  verify_safe leaf630_380_ok
+
+theorem leaf630_381_safe : Safe (rule630 table630) [(579200,581658),(572436,581658),(546353,565398)] 161138 :=
+  verify_safe leaf630_381_ok
+
+theorem leaf630_382_safe : Safe (rule630 table630) [(581658,591488),(572436,581962),(546353,555876)] 161138 :=
+  verify_safe leaf630_382_ok
+
+theorem leaf630_383_safe : Safe (rule630 table630) [(581658,583624),(572436,581962),(555876,565398)] 80569 :=
+  verify_safe leaf630_383_ok
+
+theorem leaf630_384_safe : Safe (rule630 table630) [(583624,591488),(572436,581962),(555876,565398)] 80569 :=
+  verify_safe leaf630_384_ok
+
+theorem leaf630_385_safe : Safe (rule630 table630) [(581658,591488),(572436,581962),(555876,565398),(80569,161138)] 161138 :=
+  verify_safe leaf630_385_ok
+
+theorem leaf630_386_safe : Safe (rule630 table630) [(581962,591488),(581962,591488),(546353,557780)] 161138 :=
+  verify_safe leaf630_386_ok
+
+theorem leaf630_387_safe : Safe (rule630 table630) [(581962,591488),(581962,591488),(557780,565398)] 161138 :=
+  verify_safe leaf630_387_ok
+
+theorem leaf630_388_safe : Safe (rule630 table630) [(591488,609920),(567673,578666),(541592,555876)] 161138 :=
+  verify_safe leaf630_388_ok
+
+theorem leaf630_389_safe : Safe (rule630 table630) [(591488,609920),(578666,589659),(541592,555876)] 161138 :=
+  verify_safe leaf630_389_ok
+
+theorem leaf630_390_safe : Safe (rule630 table630) [(591488,597386),(567673,576468),(555876,565398)] 161138 :=
+  verify_safe leaf630_390_ok
+
+theorem leaf630_391_safe : Safe (rule630 table630) [(597386,606234),(567673,576468),(555876,565398)] 161138 :=
+  verify_safe leaf630_391_ok
+
+theorem leaf630_392_safe : Safe (rule630 table630) [(591488,606234),(576468,585262),(555876,565398)] 161138 :=
+  verify_safe leaf630_392_ok
+
+theorem leaf630_393_safe : Safe (rule630 table630) [(606234,609920),(567673,585262),(555876,565398)] 161138 :=
+  verify_safe leaf630_393_ok
+
+theorem leaf630_394_safe : Safe (rule630 table630) [(591488,609920),(585262,589659),(555876,565398)] 161138 :=
+  verify_safe leaf630_394_ok
+
+theorem leaf630_395_safe : Safe (rule630 table630) [(591488,609920),(589659,595156),(541592,565398)] 161138 :=
+  verify_safe leaf630_395_ok
+
+theorem leaf630_396_safe : Safe (rule630 table630) [(609920,617600),(567673,595156),(541592,565398)] 161138 :=
+  verify_safe leaf630_396_ok
+
+theorem leaf630_397_safe : Safe (rule630 table630) [(579200,617600),(567673,595156),(541592,565398),(161138,322277)] 322277 :=
+  verify_safe leaf630_397_ok
+
+theorem leaf630_398_safe : Safe (rule630 table630) [(579200,617600),(549351,595156),(505882,565398),(322277,537128)] 537128 :=
+  verify_safe leaf630_398_ok
+
+theorem leaf630_399_safe : Safe (rule630 table630) [(617600,656000),(529720,595156),(505882,565398)] 537128 :=
+  verify_safe leaf630_399_ok
+
+theorem leaf630_400_safe : Safe (rule630 table630) [(579200,656000),(529720,595156),(446367,565398),(537128,565398)] 565398 :=
+  verify_safe leaf630_400_ok
+
+theorem leaf630_401_safe : Safe (rule630 table630) [(565398,576270),(565398,576270),(565398,576270)] 357094 :=
+  verify_safe leaf630_401_ok
+
+theorem leaf630_402_safe : Safe (rule630 table630) [(576270,586418),(565398,570754),(565398,570754)] 178547 :=
+  verify_safe leaf630_402_ok
+
+theorem leaf630_403_safe : Safe (rule630 table630) [(576270,586418),(570754,578253),(565398,577896)] 89274 :=
+  verify_safe leaf630_403_ok
+
+theorem leaf630_404_safe : Safe (rule630 table630) [(578253,586418),(578253,583253),(565398,577896)] 89274 :=
+  verify_safe leaf630_404_ok
+
+theorem leaf630_405_safe : Safe (rule630 table630) [(576270,586418),(570754,583253),(565398,577896),(89274,178547)] 178547 :=
+  verify_safe leaf630_405_ok
+
+theorem leaf630_406_safe : Safe (rule630 table630) [(586418,601639),(565398,583253),(565398,577896)] 178547 :=
+  verify_safe leaf630_406_ok
+
+theorem leaf630_407_safe : Safe (rule630 table630) [(577896,601639),(577896,583253),(577896,583253)] 178547 :=
+  verify_safe leaf630_407_ok
+
+theorem leaf630_408_safe : Safe (rule630 table630) [(576270,601639),(565398,583253),(565398,583253),(178547,357094)] 357094 :=
+  verify_safe leaf630_408_ok
+
+theorem leaf630_409_safe : Safe (rule630 table630) [(583253,601639),(583253,595156),(565398,595156)] 357094 :=
+  verify_safe leaf630_409_ok
+
+theorem leaf630_410_safe : Safe (rule630 table630) [(565398,601639),(565398,595156),(565398,595156),(357094,595156)] 595156 :=
+  verify_safe leaf630_410_ok
+
+theorem leaf630_411_safe : Safe (rule630 table630) [(601639,656000),(565398,595156),(565398,595156)] 595156 :=
+  verify_safe leaf630_411_ok
+
+theorem leaf630_412_safe : Safe (rule630 table630) [(595156,656000),(595156,623200)] 623200 :=
+  verify_safe leaf630_412_ok
+
+theorem leaf630_413_safe : Safe (rule630 table630) [(560000,656000),(623200,656000)] 656000 :=
+  verify_safe leaf630_413_ok
+
+theorem leaf630_414_safe : Safe (rule630 table630) [(656000,694400)] 425372 :=
+  verify_safe leaf630_414_ok
+
+theorem leaf630_415_safe : Safe (rule630 table630) [(656000,675200),(425372,472635)] 472635 :=
+  verify_safe leaf630_415_ok
+
+theorem leaf630_416_safe : Safe (rule630 table630) [(675200,694400),(425372,472635)] 472635 :=
+  verify_safe leaf630_416_ok
+
+theorem leaf630_417_safe : Safe (rule630 table630) [(694400,732800)] 425372 :=
+  verify_safe leaf630_417_ok
+
+theorem leaf630_418_safe : Safe (rule630 table630) [(694400,732800),(425372,472635)] 472635 :=
+  verify_safe leaf630_418_ok
+
+theorem leaf630_419_safe : Safe (rule630 table630) [(656000,669440),(472635,525150)] 399114 :=
+  verify_safe leaf630_419_ok
+
+theorem leaf630_420_safe : Safe (rule630 table630) [(669440,682880),(472635,525150)] 399114 :=
+  verify_safe leaf630_420_ok
+
+theorem leaf630_421_safe : Safe (rule630 table630) [(656000,682880),(472635,525150),(399114,420120)] 420120 :=
+  verify_safe leaf630_421_ok
+
+theorem leaf630_422_safe : Safe (rule630 table630) [(682880,709760),(472635,525150)] 420120 :=
+  verify_safe leaf630_422_ok
+
+theorem leaf630_423_safe : Safe (rule630 table630) [(656000,709760),(472635,525150),(420120,525150)] 525150 :=
+  verify_safe leaf630_423_ok
+
+theorem leaf630_424_safe : Safe (rule630 table630) [(709760,732800),(472635,525150)] 525150 :=
+  verify_safe leaf630_424_ok
+
+theorem leaf630_425_safe : Safe (rule630 table630) [(656000,732800),(525150,552790)] 552790 :=
+  verify_safe leaf630_425_ok
+
+theorem leaf630_426_safe : Safe (rule630 table630) [(656000,732800),(552790,581884)] 581884 :=
+  verify_safe leaf630_426_ok
+
+theorem leaf630_427_safe : Safe (rule630 table630) [(656000,732800),(581884,612509)] 612509 :=
+  verify_safe leaf630_427_ok
+
+theorem leaf630_428_safe : Safe (rule630 table630) [(732800,752000)] 612509 :=
+  verify_safe leaf630_428_ok
+
+theorem leaf630_429_safe : Safe (rule630 table630) [(656000,752000),(612509,644746)] 644746 :=
+  verify_safe leaf630_429_ok
+
+theorem leaf630_430_safe : Safe (rule630 table630) [(656000,752000),(644746,678680)] 678680 :=
+  verify_safe leaf630_430_ok
+
+theorem leaf630_431_safe : Safe (rule630 table630) [(656000,752000),(678680,714400)] 714400 :=
+  verify_safe leaf630_431_ok
+
+theorem leaf630_432_safe : Safe (rule630 table630) [(656000,752000),(714400,752000)] 752000 :=
+  verify_safe leaf630_432_ok
+
+theorem leaf630_433_safe : Safe (rule630 table630) [(752000,800000)] 800000 :=
+  verify_safe leaf630_433_ok
+
+theorem union630_0_safe : Safe (rule630 table630) [] 210000 :=
+  join_safe 0 189000 (by decide) leaf630_0_safe leaf630_1_safe
+
+theorem union630_1_safe : Safe (rule630 table630) [(252000,285600),(235620,285600),(214200,285600)] 285600 :=
+  join_safe 3 257040 (by decide) leaf630_6_safe leaf630_7_safe
+
+theorem union630_2_safe : Safe (rule630 table630) [(252000,285600),(235620,285600)] 285600 :=
+  join_safe 0 214200 (by decide) leaf630_5_safe union630_1_safe
+
+theorem union630_3_safe : Safe (rule630 table630) [(252000,285600),(214200,285600)] 285600 :=
+  join_safe 2 235620 (by decide) leaf630_4_safe union630_2_safe
+
+theorem union630_4_safe : Safe (rule630 table630) [(252000,285600)] 285600 :=
+  join_safe 0 214200 (by decide) leaf630_3_safe union630_3_safe
+
+theorem union630_5_safe : Safe (rule630 table630) [(285600,366240),(249043,272482)] 272482 :=
+  join_safe 0 217986 (by decide) leaf630_10_safe leaf630_11_safe
+
+theorem union630_6_safe : Safe (rule630 table630) [(285600,366240),(272482,366240),(219744,249043)] 249043 :=
+  join_safe 2 338113 (by decide) leaf630_13_safe leaf630_14_safe
+
+theorem union630_7_safe : Safe (rule630 table630) [(285600,366240),(272482,347488),(249043,272482)] 272482 :=
+  join_safe 0 217986 (by decide) leaf630_15_safe leaf630_16_safe
+
+theorem union630_8_safe : Safe (rule630 table630) [(285600,366240),(272482,366240),(249043,272482)] 272482 :=
+  join_safe 2 347488 (by decide) union630_7_safe leaf630_17_safe
+
+theorem union630_9_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234),(240268,291234),(218426,291234)] 291234 :=
+  join_safe 1 350112 (by decide) leaf630_21_safe leaf630_22_safe
+
+theorem union630_10_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234),(240268,291234)] 291234 :=
+  join_safe 0 218426 (by decide) leaf630_20_safe union630_9_safe
+
+theorem union630_11_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234),(218426,291234)] 291234 :=
+  join_safe 4 240268 (by decide) leaf630_19_safe union630_10_safe
+
+theorem union630_12_safe : Safe (rule630 table630) [(285600,366240),(272482,291234),(272482,291234)] 291234 :=
+  join_safe 0 218426 (by decide) leaf630_18_safe union630_11_safe
+
+theorem union630_13_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,347488),(249043,295922),(251534,295922)] 295922 :=
+  join_safe 2 321236 (by decide) leaf630_26_safe leaf630_27_safe
+
+theorem union630_14_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(249043,295922),(251534,295922)] 295922 :=
+  join_safe 3 347488 (by decide) union630_13_safe leaf630_28_safe
+
+theorem union630_15_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(249043,295922)] 295922 :=
+  join_safe 0 251534 (by decide) leaf630_25_safe union630_14_safe
+
+theorem union630_16_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,331081),(295922,331081),(272482,331081)] 331081 :=
+  join_safe 0 248311 (by decide) leaf630_32_safe leaf630_33_safe
+
+theorem union630_17_safe : Safe (rule630 table630) [(331081,366240),(331081,366240),(331081,366240),(295922,366240),(272482,366240)] 366240 :=
+  join_safe 0 256368 (by decide) leaf630_34_safe leaf630_35_safe
+
+theorem union630_18_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240),(272482,366240)] 366240 :=
+  join_safe 3 331081 (by decide) union630_16_safe union630_17_safe
+
+theorem union630_19_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240),(249043,366240)] 366240 :=
+  join_safe 5 272482 (by decide) leaf630_31_safe union630_18_safe
+
+theorem union630_20_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240),(219744,366240)] 366240 :=
+  join_safe 5 249043 (by decide) leaf630_30_safe union630_19_safe
+
+theorem union630_21_safe : Safe (rule630 table630) [(295922,366240),(295922,366240),(295922,366240),(295922,366240)] 366240 :=
+  join_safe 0 219744 (by decide) leaf630_29_safe union630_20_safe
+
+theorem union630_22_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(249043,366240)] 366240 :=
+  join_safe 4 295922 (by decide) union630_15_safe union630_21_safe
+
+theorem union630_23_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240),(219744,366240)] 366240 :=
+  join_safe 4 249043 (by decide) leaf630_24_safe union630_22_safe
+
+theorem union630_24_safe : Safe (rule630 table630) [(291234,366240),(291234,366240),(272482,366240)] 366240 :=
+  join_safe 0 219744 (by decide) leaf630_23_safe union630_23_safe
+
+theorem union630_25_safe : Safe (rule630 table630) [(285600,366240),(272482,366240),(272482,366240)] 366240 :=
+  join_safe 2 291234 (by decide) union630_12_safe union630_24_safe
+
+theorem union630_26_safe : Safe (rule630 table630) [(285600,366240),(272482,366240),(249043,366240)] 366240 :=
+  join_safe 3 272482 (by decide) union630_8_safe union630_25_safe
+
+theorem union630_27_safe : Safe (rule630 table630) [(285600,366240),(272482,366240),(219744,366240)] 366240 :=
+  join_safe 3 249043 (by decide) union630_6_safe union630_26_safe
+
+theorem union630_28_safe : Safe (rule630 table630) [(285600,366240),(272482,366240)] 366240 :=
+  join_safe 0 219744 (by decide) leaf630_12_safe union630_27_safe
+
+theorem union630_29_safe : Safe (rule630 table630) [(285600,366240),(249043,366240)] 366240 :=
+  join_safe 2 272482 (by decide) union630_5_safe union630_28_safe
+
+theorem union630_30_safe : Safe (rule630 table630) [(285600,366240),(219744,366240)] 366240 :=
+  join_safe 2 249043 (by decide) leaf630_9_safe union630_29_safe
+
+theorem union630_31_safe : Safe (rule630 table630) [(285600,366240)] 366240 :=
+  join_safe 0 219744 (by decide) leaf630_8_safe union630_30_safe
+
+theorem union630_32_safe : Safe (rule630 table630) [(366240,420000),(252000,285600)] 285600 :=
+  join_safe 0 257040 (by decide) leaf630_37_safe leaf630_38_safe
+
+theorem union630_33_safe : Safe (rule630 table630) [(366240,420000),(285600,312480)] 312480 :=
+  join_safe 0 265608 (by decide) leaf630_39_safe leaf630_40_safe
+
+theorem union630_34_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(299880,352800),(299880,352800),(299880,352800),(246960,352800)] 352800 :=
+  join_safe 6 310464 (by decide) leaf630_49_safe leaf630_50_safe
+
+theorem union630_35_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(299880,352800),(299880,352800),(299880,352800)] 352800 :=
+  join_safe 0 246960 (by decide) leaf630_48_safe union630_34_safe
+
+theorem union630_36_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(288288,352800),(268128,352800),(246960,352800)] 352800 :=
+  join_safe 5 299880 (by decide) leaf630_47_safe union630_35_safe
+
+theorem union630_37_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(288288,352800),(268128,352800)] 352800 :=
+  join_safe 0 246960 (by decide) leaf630_46_safe union630_36_safe
+
+theorem union630_38_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,352800),(268128,352800)] 352800 :=
+  join_safe 3 288288 (by decide) leaf630_45_safe union630_37_safe
+
+theorem union630_39_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,352800),(246960,352800)] 352800 :=
+  join_safe 4 268128 (by decide) leaf630_44_safe union630_38_safe
+
+theorem union630_40_safe : Safe (rule630 table630) [(366240,420000),(312480,387744),(272160,352800)] 352800 :=
+  join_safe 0 246960 (by decide) leaf630_43_safe union630_39_safe
+
+theorem union630_41_safe : Safe (rule630 table630) [(366240,420000),(312480,420000),(272160,352800)] 352800 :=
+  join_safe 2 387744 (by decide) union630_40_safe leaf630_51_safe
+
+theorem union630_42_safe : Safe (rule630 table630) [(366240,420000),(312480,420000),(252000,352800)] 352800 :=
+  join_safe 3 272160 (by decide) leaf630_42_safe union630_41_safe
+
+theorem union630_43_safe : Safe (rule630 table630) [(379680,420000),(379680,420000),(352800,420000),(324307,393120),(312610,393120),(281160,361670)] 361670 :=
+  join_safe 4 338070 (by decide) leaf630_64_safe leaf630_65_safe
+
+theorem union630_44_safe : Safe (rule630 table630) [(379680,420000),(379680,420000),(352800,420000),(324307,393120),(312610,393120),(261032,361670)] 361670 :=
+  join_safe 6 281160 (by decide) leaf630_63_safe union630_43_safe
+
+theorem union630_45_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(324307,393120),(312610,393120),(261032,361670)] 361670 :=
+  join_safe 2 379680 (by decide) leaf630_62_safe union630_44_safe
+
+theorem union630_46_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(324307,393120),(292482,393120),(261032,361670)] 361670 :=
+  join_safe 5 312610 (by decide) leaf630_61_safe union630_45_safe
+
+theorem union630_47_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120),(261032,361670)] 361670 :=
+  join_safe 4 324307 (by decide) leaf630_60_safe union630_46_safe
+
+theorem union630_48_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120),(235872,361670)] 361670 :=
+  join_safe 6 261032 (by decide) leaf630_59_safe union630_47_safe
+
+theorem union630_49_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120),(235872,393120)] 393120 :=
+  join_safe 6 361670 (by decide) union630_48_safe leaf630_66_safe
+
+theorem union630_50_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(292482,393120)] 393120 :=
+  join_safe 0 235872 (by decide) leaf630_58_safe union630_49_safe
+
+theorem union630_51_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(307104,393120),(267322,393120)] 393120 :=
+  join_safe 5 292482 (by decide) leaf630_57_safe union630_50_safe
+
+theorem union630_52_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,393120),(267322,393120)] 393120 :=
+  join_safe 4 307104 (by decide) leaf630_56_safe union630_51_safe
+
+theorem union630_53_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,393120),(235872,393120)] 393120 :=
+  join_safe 5 267322 (by decide) leaf630_55_safe union630_52_safe
+
+theorem union630_54_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,393120)] 393120 :=
+  join_safe 0 235872 (by decide) leaf630_54_safe union630_53_safe
+
+theorem union630_55_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(285600,420000)] 420000 :=
+  join_safe 4 393120 (by decide) union630_54_safe leaf630_67_safe
+
+theorem union630_56_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000),(252000,420000)] 420000 :=
+  join_safe 4 285600 (by decide) leaf630_53_safe union630_55_safe
+
+theorem union630_57_safe : Safe (rule630 table630) [(366240,420000),(352800,420000),(352800,420000)] 420000 :=
+  join_safe 0 252000 (by decide) leaf630_52_safe union630_56_safe
+
+theorem union630_58_safe : Safe (rule630 table630) [(366240,420000),(312480,420000),(252000,420000)] 420000 :=
+  join_safe 3 352800 (by decide) union630_42_safe union630_57_safe
+
+theorem union630_59_safe : Safe (rule630 table630) [(366240,420000),(312480,420000)] 420000 :=
+  join_safe 0 252000 (by decide) leaf630_41_safe union630_58_safe
+
+theorem union630_60_safe : Safe (rule630 table630) [(366240,420000),(285600,420000)] 420000 :=
+  join_safe 2 312480 (by decide) union630_33_safe union630_59_safe
+
+theorem union630_61_safe : Safe (rule630 table630) [(366240,420000),(252000,420000)] 420000 :=
+  join_safe 2 285600 (by decide) union630_32_safe union630_60_safe
+
+theorem union630_62_safe : Safe (rule630 table630) [(366240,420000)] 420000 :=
+  join_safe 0 252000 (by decide) leaf630_36_safe union630_61_safe
+
+theorem union630_63_safe : Safe (rule630 table630) [(285600,420000)] 420000 :=
+  join_safe 1 366240 (by decide) union630_31_safe union630_62_safe
+
+theorem union630_64_safe : Safe (rule630 table630) [(252000,420000)] 420000 :=
+  join_safe 1 285600 (by decide) union630_4_safe union630_63_safe
+
+theorem union630_65_safe : Safe (rule630 table630) [(210000,420000)] 420000 :=
+  join_safe 1 252000 (by decide) leaf630_2_safe union630_64_safe
+
+theorem union630_66_safe : Safe (rule630 table630) [] 420000 :=
+  join_safe 0 210000 (by decide) union630_0_safe union630_65_safe
+
+theorem union630_67_safe : Safe (rule630 table630) [(420000,490000)] 294000 :=
+  join_safe 1 441000 (by decide) leaf630_68_safe leaf630_69_safe
+
+theorem union630_68_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(283220,333200)] 333200 :=
+  join_safe 0 299880 (by decide) leaf630_73_safe leaf630_74_safe
+
+theorem union630_69_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(166600,333200)] 333200 :=
+  join_safe 3 283220 (by decide) leaf630_72_safe union630_68_safe
+
+theorem union630_70_safe : Safe (rule630 table630) [(420000,490000),(313600,392000)] 333200 :=
+  join_safe 0 166600 (by decide) leaf630_71_safe union630_69_safe
+
+theorem union630_71_safe : Safe (rule630 table630) [(420000,490000),(344960,392000),(344960,392000),(329280,392000),(307704,371930),(276716,371930)] 371930 :=
+  join_safe 6 295759 (by decide) leaf630_90_safe leaf630_91_safe
+
+theorem union630_72_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(276716,371930)] 371930 :=
+  join_safe 3 344960 (by decide) leaf630_89_safe union630_71_safe
+
+theorem union630_73_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(252912,371930)] 371930 :=
+  join_safe 6 276716 (by decide) leaf630_88_safe union630_72_safe
+
+theorem union630_74_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(223158,371930)] 371930 :=
+  join_safe 6 252912 (by decide) leaf630_87_safe union630_73_safe
+
+theorem union630_75_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930),(185965,371930)] 371930 :=
+  join_safe 6 223158 (by decide) leaf630_86_safe union630_74_safe
+
+theorem union630_76_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(307704,371930)] 371930 :=
+  join_safe 0 185965 (by decide) leaf630_85_safe union630_75_safe
+
+theorem union630_77_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(329280,392000),(291648,371930)] 371930 :=
+  join_safe 5 307704 (by decide) leaf630_84_safe union630_76_safe
+
+theorem union630_78_safe : Safe (rule630 table630) [(420000,490000),(341824,392000),(333200,392000),(313600,392000),(291648,371930)] 371930 :=
+  join_safe 4 329280 (by decide) leaf630_83_safe union630_77_safe
+
+theorem union630_79_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(291648,371930)] 371930 :=
+  join_safe 2 341824 (by decide) leaf630_82_safe union630_78_safe
+
+theorem union630_80_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(291648,392000)] 392000 :=
+  join_safe 5 371930 (by decide) union630_79_safe leaf630_92_safe
+
+theorem union630_81_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(266560,392000)] 392000 :=
+  join_safe 5 291648 (by decide) leaf630_81_safe union630_80_safe
+
+theorem union630_82_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(235200,392000)] 392000 :=
+  join_safe 5 266560 (by decide) leaf630_80_safe union630_81_safe
+
+theorem union630_83_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000),(196000,392000)] 392000 :=
+  join_safe 5 235200 (by decide) leaf630_79_safe union630_82_safe
+
+theorem union630_84_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(313600,392000)] 392000 :=
+  join_safe 0 196000 (by decide) leaf630_78_safe union630_83_safe
+
+theorem union630_85_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000),(294000,392000)] 392000 :=
+  join_safe 4 313600 (by decide) leaf630_77_safe union630_84_safe
+
+theorem union630_86_safe : Safe (rule630 table630) [(420000,490000),(329280,392000),(333200,392000)] 392000 :=
+  join_safe 0 294000 (by decide) leaf630_76_safe union630_85_safe
+
+theorem union630_87_safe : Safe (rule630 table630) [(420000,490000),(313600,392000),(333200,392000)] 392000 :=
+  join_safe 2 329280 (by decide) leaf630_75_safe union630_86_safe
+
+theorem union630_88_safe : Safe (rule630 table630) [(420000,490000),(313600,392000)] 392000 :=
+  join_safe 0 333200 (by decide) union630_70_safe union630_87_safe
+
+theorem union630_89_safe : Safe (rule630 table630) [(420000,490000),(294000,392000)] 392000 :=
+  join_safe 2 313600 (by decide) leaf630_70_safe union630_88_safe
+
+theorem union630_90_safe : Safe (rule630 table630) [(420000,490000)] 392000 :=
+  join_safe 0 294000 (by decide) union630_67_safe union630_89_safe
+
+theorem union630_91_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(283651,352800)] 352800 :=
+  join_safe 4 318226 (by decide) leaf630_98_safe leaf630_99_safe
+
+theorem union630_92_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(254016,352800)] 352800 :=
+  join_safe 4 283651 (by decide) leaf630_97_safe union630_91_safe
+
+theorem union630_93_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800),(211680,352800)] 352800 :=
+  join_safe 4 254016 (by decide) leaf630_96_safe union630_92_safe
+
+theorem union630_94_safe : Safe (rule630 table630) [(420000,490000),(392000,454720),(294000,352800)] 352800 :=
+  join_safe 0 211680 (by decide) leaf630_95_safe union630_93_safe
+
+theorem union630_95_safe : Safe (rule630 table630) [(420000,490000),(392000,470400),(294000,352800)] 352800 :=
+  join_safe 2 454720 (by decide) union630_94_safe leaf630_100_safe
+
+theorem union630_96_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(294000,352800)] 352800 :=
+  join_safe 2 470400 (by decide) union630_95_safe leaf630_101_safe
+
+theorem union630_97_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(317598,366912),(291768,366912)] 366912 :=
+  join_safe 1 441000 (by decide) leaf630_110_safe leaf630_111_safe
+
+theorem union630_98_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(291768,366912)] 366912 :=
+  join_safe 4 317598 (by decide) leaf630_109_safe union630_97_safe
+
+theorem union630_99_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(272982,366912)] 366912 :=
+  join_safe 5 291768 (by decide) leaf630_108_safe union630_98_safe
+
+theorem union630_100_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(249500,366912)] 366912 :=
+  join_safe 5 272982 (by decide) leaf630_107_safe union630_99_safe
+
+theorem union630_101_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912),(220147,366912)] 366912 :=
+  join_safe 5 249500 (by decide) leaf630_106_safe union630_100_safe
+
+theorem union630_102_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(305270,366912)] 366912 :=
+  join_safe 0 220147 (by decide) leaf630_105_safe union630_101_safe
+
+theorem union630_103_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(289860,366912)] 366912 :=
+  join_safe 4 305270 (by decide) leaf630_104_safe union630_102_safe
+
+theorem union630_104_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(256838,366912)] 366912 :=
+  join_safe 4 289860 (by decide) leaf630_103_safe union630_103_safe
+
+theorem union630_105_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680)] 366912 :=
+  join_safe 0 256838 (by decide) leaf630_102_safe union630_104_safe
+
+theorem union630_106_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680),(366912,407680)] 407680 :=
+  join_safe 0 346528 (by decide) leaf630_112_safe leaf630_113_safe
+
+theorem union630_107_safe : Safe (rule630 table630) [(420000,490000),(392000,441000),(352800,407680)] 407680 :=
+  join_safe 0 366912 (by decide) union630_105_safe union630_106_safe
+
+theorem union630_108_safe : Safe (rule630 table630) [(441000,490000),(441000,490000),(352800,407680),(346528,407680)] 407680 :=
+  join_safe 4 370989 (by decide) leaf630_115_safe leaf630_116_safe
+
+theorem union630_109_safe : Safe (rule630 table630) [(441000,490000),(441000,490000),(352800,407680)] 407680 :=
+  join_safe 0 346528 (by decide) leaf630_114_safe union630_108_safe
+
+theorem union630_110_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(352800,407680)] 407680 :=
+  join_safe 2 441000 (by decide) union630_107_safe union630_109_safe
+
+theorem union630_111_safe : Safe (rule630 table630) [(420000,490000),(407680,432376),(407680,432376),(352800,432376),(302663,432376)] 432376 :=
+  join_safe 5 406433 (by decide) leaf630_121_safe leaf630_122_safe
+
+theorem union630_112_safe : Safe (rule630 table630) [(420000,490000),(407680,432376),(407680,432376),(352800,432376)] 432376 :=
+  join_safe 0 302663 (by decide) leaf630_120_safe union630_111_safe
+
+theorem union630_113_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(407680,473536),(374752,409875)] 348394 :=
+  join_safe 2 461188 (by decide) leaf630_125_safe leaf630_126_safe
+
+theorem union630_114_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(407680,473536),(374752,409875)] 409875 :=
+  join_safe 0 348394 (by decide) union630_113_safe leaf630_127_safe
+
+theorem union630_115_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(231576,297889),(168009,244269)] 244269 :=
+  join_safe 6 229017 (by decide) leaf630_142_safe leaf630_143_safe
+
+theorem union630_116_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(214998,297889),(168009,244269)] 244269 :=
+  join_safe 5 231576 (by decide) leaf630_141_safe union630_115_safe
+
+theorem union630_117_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(426734,452023),(214998,297889),(148944,244269)] 244269 :=
+  join_safe 6 168009 (by decide) leaf630_140_safe union630_116_safe
+
+theorem union630_118_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(437275,463350),(409875,452023),(214998,297889),(148944,244269)] 244269 :=
+  join_safe 4 426734 (by decide) leaf630_139_safe union630_117_safe
+
+theorem union630_119_safe : Safe (rule630 table630) [(460497,490000),(448972,478475),(430756,463350),(409875,452023),(214998,297889),(148944,244269)] 244269 :=
+  join_safe 3 437275 (by decide) leaf630_138_safe union630_118_safe
+
+theorem union630_120_safe : Safe (rule630 table630) [(460497,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889),(148944,244269)] 244269 :=
+  join_safe 2 448972 (by decide) leaf630_137_safe union630_119_safe
+
+theorem union630_121_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889),(148944,244269)] 244269 :=
+  join_safe 1 460497 (by decide) leaf630_136_safe union630_120_safe
+
+theorem union630_122_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889),(148944,268100)] 268100 :=
+  join_safe 6 244269 (by decide) union630_121_safe leaf630_144_safe
+
+theorem union630_123_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889),(148944,297889)] 297889 :=
+  join_safe 6 268100 (by decide) union630_122_safe leaf630_145_safe
+
+theorem union630_124_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(430756,463350),(409875,452023),(214998,297889)] 297889 :=
+  join_safe 0 148944 (by decide) leaf630_135_safe union630_123_safe
+
+theorem union630_125_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(422607,463350),(409875,452023),(214998,297889)] 297889 :=
+  join_safe 3 430756 (by decide) leaf630_134_safe union630_124_safe
+
+theorem union630_126_safe : Safe (rule630 table630) [(453121,490000),(441596,478475),(422607,463350),(409875,462560),(214998,297889)] 297889 :=
+  join_safe 4 452023 (by decide) union630_125_safe leaf630_146_safe
+
+theorem union630_127_safe : Safe (rule630 table630) [(453121,490000),(432376,478475),(422607,463350),(409875,462560),(214998,297889)] 297889 :=
+  join_safe 2 441596 (by decide) leaf630_133_safe union630_126_safe
+
+theorem union630_128_safe : Safe (rule630 table630) [(453121,490000),(432376,478475),(422607,463350),(409875,462560),(194275,297889)] 297889 :=
+  join_safe 5 214998 (by decide) leaf630_132_safe union630_127_safe
+
+theorem union630_129_safe : Safe (rule630 table630) [(443901,490000),(432376,478475),(422607,463350),(409875,462560),(194275,297889)] 297889 :=
+  join_safe 1 453121 (by decide) leaf630_131_safe union630_128_safe
+
+theorem union630_130_safe : Safe (rule630 table630) [(443901,490000),(432376,478475),(422607,463350),(409875,462560),(194275,323792)] 323792 :=
+  join_safe 5 297889 (by decide) union630_129_safe leaf630_147_safe
+
+theorem union630_131_safe : Safe (rule630 table630) [(443901,490000),(432376,478475),(422607,473536),(409875,462560),(194275,323792)] 323792 :=
+  join_safe 3 463350 (by decide) union630_130_safe leaf630_148_safe
+
+theorem union630_132_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(194275,323792)] 323792 :=
+  join_safe 2 478475 (by decide) union630_131_safe leaf630_149_safe
+
+theorem union630_133_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(161896,323792)] 323792 :=
+  join_safe 5 194275 (by decide) leaf630_130_safe union630_132_safe
+
+theorem union630_134_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560)] 323792 :=
+  join_safe 0 161896 (by decide) leaf630_129_safe union630_133_safe
+
+theorem union630_135_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,473536),(409875,462560)] 323792 :=
+  join_safe 3 422607 (by decide) leaf630_128_safe union630_134_safe
+
+theorem union630_136_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(323792,393176)] 393176 :=
+  join_safe 2 455426 (by decide) leaf630_151_safe leaf630_152_safe
+
+theorem union630_137_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,473536),(409875,462560),(323792,393176)] 393176 :=
+  join_safe 3 422607 (by decide) leaf630_150_safe union630_136_safe
+
+theorem union630_138_safe : Safe (rule630 table630) [(443901,490000),(432376,455426),(422607,455426),(409875,455426),(393176,448683)] 384690 :=
+  join_safe 5 420930 (by decide) leaf630_154_safe leaf630_155_safe
+
+theorem union630_139_safe : Safe (rule630 table630) [(455426,490000),(455426,490000),(422607,473536),(409875,462560),(393176,448683)] 384690 :=
+  join_safe 4 436218 (by decide) leaf630_156_safe leaf630_157_safe
+
+theorem union630_140_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683)] 384690 :=
+  join_safe 2 455426 (by decide) union630_138_safe union630_139_safe
+
+theorem union630_141_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683)] 404937 :=
+  join_safe 0 384690 (by decide) union630_140_safe leaf630_158_safe
+
+theorem union630_142_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683)] 426249 :=
+  join_safe 0 404937 (by decide) union630_141_safe leaf630_159_safe
+
+theorem union630_143_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,448683)] 448683 :=
+  join_safe 0 426249 (by decide) union630_142_safe leaf630_160_safe
+
+theorem union630_144_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(422607,473536),(409875,462560),(393176,462560)] 462560 :=
+  join_safe 5 448683 (by decide) union630_143_safe leaf630_161_safe
+
+theorem union630_145_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,473536),(409875,462560),(393176,462560)] 462560 :=
+  join_safe 3 422607 (by decide) leaf630_153_safe union630_144_safe
+
+theorem union630_146_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,473536),(409875,462560),(323792,462560)] 462560 :=
+  join_safe 5 393176 (by decide) union630_137_safe union630_145_safe
+
+theorem union630_147_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(409875,473536),(409875,462560)] 462560 :=
+  join_safe 0 323792 (by decide) union630_135_safe union630_146_safe
+
+theorem union630_148_safe : Safe (rule630 table630) [(443901,490000),(432376,490000),(407680,473536),(374752,462560)] 462560 :=
+  join_safe 4 409875 (by decide) union630_114_safe union630_147_safe
+
+theorem union630_149_safe : Safe (rule630 table630) [(432376,490000),(432376,490000),(407680,473536),(374752,462560)] 462560 :=
+  join_safe 1 443901 (by decide) leaf630_124_safe union630_148_safe
+
+theorem union630_150_safe : Safe (rule630 table630) [(432376,490000),(432376,490000),(407680,490000),(374752,462560)] 462560 :=
+  join_safe 3 473536 (by decide) union630_149_safe leaf630_162_safe
+
+theorem union630_151_safe : Safe (rule630 table630) [(432376,490000),(432376,490000),(407680,490000),(352800,462560)] 462560 :=
+  join_safe 4 374752 (by decide) leaf630_123_safe union630_150_safe
+
+theorem union630_152_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(352800,462560)] 462560 :=
+  join_safe 2 432376 (by decide) union630_112_safe union630_151_safe
+
+theorem union630_153_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(352800,490000)] 490000 :=
+  join_safe 4 462560 (by decide) union630_152_safe leaf630_163_safe
+
+theorem union630_154_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(294000,490000)] 490000 :=
+  join_safe 4 352800 (by decide) leaf630_119_safe union630_153_safe
+
+theorem union630_155_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000),(245000,490000)] 490000 :=
+  join_safe 4 294000 (by decide) leaf630_118_safe union630_154_safe
+
+theorem union630_156_safe : Safe (rule630 table630) [(420000,490000),(407680,490000),(407680,490000)] 490000 :=
+  join_safe 0 245000 (by decide) leaf630_117_safe union630_155_safe
+
+theorem union630_157_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(352800,490000)] 490000 :=
+  join_safe 3 407680 (by decide) union630_110_safe union630_156_safe
+
+theorem union630_158_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(294000,490000)] 490000 :=
+  join_safe 3 352800 (by decide) union630_96_safe union630_157_safe
+
+theorem union630_159_safe : Safe (rule630 table630) [(420000,490000),(392000,490000),(245000,490000)] 490000 :=
+  join_safe 3 294000 (by decide) leaf630_94_safe union630_158_safe
+
+theorem union630_160_safe : Safe (rule630 table630) [(420000,490000),(392000,490000)] 490000 :=
+  join_safe 0 245000 (by decide) leaf630_93_safe union630_159_safe
+
+theorem union630_161_safe : Safe (rule630 table630) [(420000,490000)] 490000 :=
+  join_safe 0 392000 (by decide) union630_90_safe union630_160_safe
+
+theorem union630_162_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800),(319872,380800)] 380800 :=
+  join_safe 0 285600 (by decide) leaf630_169_safe leaf630_170_safe
+
+theorem union630_163_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800),(304640,380800)] 380800 :=
+  join_safe 4 319872 (by decide) leaf630_168_safe union630_162_safe
+
+theorem union630_164_safe : Safe (rule630 table630) [(490000,532000),(336000,380800),(323680,380800)] 380800 :=
+  join_safe 0 304640 (by decide) leaf630_167_safe union630_163_safe
+
+theorem union630_165_safe : Safe (rule630 table630) [(490000,532000),(336000,380800)] 380800 :=
+  join_safe 0 323680 (by decide) leaf630_166_safe union630_164_safe
+
+theorem union630_166_safe : Safe (rule630 table630) [(490000,560000),(336000,380800)] 380800 :=
+  join_safe 1 532000 (by decide) union630_165_safe leaf630_171_safe
+
+theorem union630_167_safe : Safe (rule630 table630) [(490000,532000),(380800,409472)] 368525 :=
+  join_safe 0 313246 (by decide) leaf630_172_safe leaf630_173_safe
+
+theorem union630_168_safe : Safe (rule630 table630) [(490000,560000),(380800,409472)] 368525 :=
+  join_safe 1 532000 (by decide) union630_167_safe leaf630_174_safe
+
+theorem union630_169_safe : Safe (rule630 table630) [(490000,532000),(380800,409472),(368525,409472)] 409472 :=
+  join_safe 0 348051 (by decide) leaf630_175_safe leaf630_176_safe
+
+theorem union630_170_safe : Safe (rule630 table630) [(490000,560000),(380800,409472),(368525,409472)] 409472 :=
+  join_safe 1 532000 (by decide) union630_169_safe leaf630_177_safe
+
+theorem union630_171_safe : Safe (rule630 table630) [(490000,560000),(380800,409472)] 409472 :=
+  join_safe 0 368525 (by decide) union630_168_safe union630_170_safe
+
+theorem union630_172_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(314496,348042)] 348042 :=
+  join_safe 1 532000 (by decide) leaf630_180_safe leaf630_181_safe
+
+theorem union630_173_safe : Safe (rule630 table630) [(504000,560000),(466816,524160),(314496,348042)] 348042 :=
+  join_safe 1 532000 (by decide) leaf630_183_safe leaf630_184_safe
+
+theorem union630_174_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(314496,348042)] 348042 :=
+  join_safe 1 504000 (by decide) leaf630_182_safe union630_173_safe
+
+theorem union630_175_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(314496,348042)] 348042 :=
+  join_safe 2 466816 (by decide) union630_172_safe union630_174_safe
+
+theorem union630_176_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(348042,371797)] 371797 :=
+  join_safe 1 518000 (by decide) leaf630_185_safe leaf630_186_safe
+
+theorem union630_177_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,419306),(280090,354780)] 354780 :=
+  join_safe 1 518000 (by decide) leaf630_189_safe leaf630_190_safe
+
+theorem union630_178_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816),(280090,354780)] 354780 :=
+  join_safe 3 419306 (by decide) union630_177_safe leaf630_191_safe
+
+theorem union630_179_safe : Safe (rule630 table630) [(490000,518000),(409472,466816),(371797,419306),(354780,419306)] 419306 :=
+  join_safe 4 393496 (by decide) leaf630_192_safe leaf630_193_safe
+
+theorem union630_180_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(387043,419306),(387043,419306)] 419306 :=
+  join_safe 0 314480 (by decide) leaf630_195_safe leaf630_196_safe
+
+theorem union630_181_safe : Safe (rule630 table630) [(518000,560000),(409472,466816),(371797,419306),(354780,419306)] 419306 :=
+  join_safe 4 387043 (by decide) leaf630_194_safe union630_180_safe
+
+theorem union630_182_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,419306),(354780,419306)] 419306 :=
+  join_safe 1 518000 (by decide) union630_179_safe union630_181_safe
+
+theorem union630_183_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(377187,413039)] 413039 :=
+  join_safe 0 351083 (by decide) leaf630_198_safe leaf630_199_safe
+
+theorem union630_184_safe : Safe (rule630 table630) [(490000,518000),(438310,466816),(438310,466816),(428097,450683)] 305056 :=
+  join_safe 2 449712 (by decide) leaf630_203_safe leaf630_204_safe
+
+theorem union630_185_safe : Safe (rule630 table630) [(490000,518000),(438310,466816),(438310,466816),(413039,450683)] 305056 :=
+  join_safe 4 428097 (by decide) leaf630_202_safe union630_184_safe
+
+theorem union630_186_safe : Safe (rule630 table630) [(490000,518000),(438310,466816),(438310,466816),(413039,450683)] 321112 :=
+  join_safe 0 305056 (by decide) union630_185_safe leaf630_205_safe
+
+theorem union630_187_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,466816),(413039,450683)] 321112 :=
+  join_safe 3 438310 (by decide) leaf630_201_safe union630_186_safe
+
+theorem union630_188_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,466816),(413039,450683)] 428149 :=
+  join_safe 0 321112 (by decide) union630_187_safe leaf630_206_safe
+
+theorem union630_189_safe : Safe (rule630 table630) [(490000,518000),(428808,466816),(419306,466816),(413039,450683)] 450683 :=
+  join_safe 0 428149 (by decide) union630_188_safe leaf630_207_safe
+
+theorem union630_190_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(413039,450683)] 450683 :=
+  join_safe 2 428808 (by decide) leaf630_200_safe union630_189_safe
+
+theorem union630_191_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(413039,466816)] 466816 :=
+  join_safe 4 450683 (by decide) union630_190_safe leaf630_208_safe
+
+theorem union630_192_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(377187,466816)] 466816 :=
+  join_safe 4 413039 (by decide) union630_183_safe union630_191_safe
+
+theorem union630_193_safe : Safe (rule630 table630) [(490000,518000),(419306,466816),(419306,466816),(354780,466816)] 466816 :=
+  join_safe 4 377187 (by decide) leaf630_197_safe union630_192_safe
+
+theorem union630_194_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(354780,390632)] 390632 :=
+  join_safe 0 292974 (by decide) leaf630_209_safe leaf630_210_safe
+
+theorem union630_195_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,466816),(417520,444409),(199448,309488)] 309488 :=
+  join_safe 3 433559 (by decide) leaf630_215_safe leaf630_216_safe
+
+theorem union630_196_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,466816),(390632,444409),(199448,309488)] 309488 :=
+  join_safe 4 417520 (by decide) leaf630_214_safe union630_195_safe
+
+theorem union630_197_safe : Safe (rule630 table630) [(518000,534800),(428808,466816),(419306,466816),(390632,444409),(171938,309488)] 309488 :=
+  join_safe 5 199448 (by decide) leaf630_213_safe union630_196_safe
+
+theorem union630_198_safe : Safe (rule630 table630) [(518000,560000),(428808,466816),(419306,466816),(390632,444409),(171938,309488)] 309488 :=
+  join_safe 1 534800 (by decide) union630_197_safe leaf630_217_safe
+
+theorem union630_199_safe : Safe (rule630 table630) [(518000,560000),(428808,466816),(419306,466816),(390632,444409),(171938,343876)] 343876 :=
+  join_safe 5 309488 (by decide) union630_198_safe leaf630_218_safe
+
+theorem union630_200_safe : Safe (rule630 table630) [(518000,560000),(428808,466816),(419306,466816),(390632,444409)] 343876 :=
+  join_safe 0 171938 (by decide) leaf630_212_safe union630_199_safe
+
+theorem union630_201_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 343876 :=
+  join_safe 2 428808 (by decide) leaf630_211_safe union630_200_safe
+
+theorem union630_202_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 361975 :=
+  join_safe 0 343876 (by decide) union630_201_safe leaf630_219_safe
+
+theorem union630_203_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 381026 :=
+  join_safe 0 361975 (by decide) union630_202_safe leaf630_220_safe
+
+theorem union630_204_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 401080 :=
+  join_safe 0 381026 (by decide) union630_203_safe leaf630_221_safe
+
+theorem union630_205_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 422189 :=
+  join_safe 0 401080 (by decide) union630_204_safe leaf630_222_safe
+
+theorem union630_206_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(390632,444409)] 444409 :=
+  join_safe 0 422189 (by decide) union630_205_safe leaf630_223_safe
+
+theorem union630_207_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(354780,444409)] 444409 :=
+  join_safe 4 390632 (by decide) union630_194_safe union630_206_safe
+
+theorem union630_208_safe : Safe (rule630 table630) [(518000,560000),(419306,466816),(419306,466816),(354780,466816)] 466816 :=
+  join_safe 4 444409 (by decide) union630_207_safe leaf630_224_safe
+
+theorem union630_209_safe : Safe (rule630 table630) [(490000,560000),(419306,466816),(419306,466816),(354780,466816)] 466816 :=
+  join_safe 1 518000 (by decide) union630_193_safe union630_208_safe
+
+theorem union630_210_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816),(354780,466816)] 466816 :=
+  join_safe 3 419306 (by decide) union630_182_safe union630_209_safe
+
+theorem union630_211_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816),(280090,466816)] 466816 :=
+  join_safe 4 354780 (by decide) union630_178_safe union630_210_safe
+
+theorem union630_212_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816),(233408,466816)] 466816 :=
+  join_safe 4 280090 (by decide) leaf630_188_safe union630_211_safe
+
+theorem union630_213_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(371797,466816)] 466816 :=
+  join_safe 0 233408 (by decide) leaf630_187_safe union630_212_safe
+
+theorem union630_214_safe : Safe (rule630 table630) [(490000,560000),(409472,466816),(348042,466816)] 466816 :=
+  join_safe 3 371797 (by decide) union630_176_safe union630_213_safe
+
+theorem union630_215_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(348042,482227),(241114,356848)] 356848 :=
+  join_safe 3 415134 (by decide) leaf630_226_safe leaf630_227_safe
+
+theorem union630_216_safe : Safe (rule630 table630) [(518000,560000),(495488,524160),(348042,401716),(292037,356848)] 356848 :=
+  join_safe 1 539000 (by decide) leaf630_231_safe leaf630_232_safe
+
+theorem union630_217_safe : Safe (rule630 table630) [(518000,560000),(495488,524160),(348042,401716),(275834,356848)] 356848 :=
+  join_safe 4 292037 (by decide) leaf630_230_safe union630_216_safe
+
+theorem union630_218_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(348042,401716),(275834,356848)] 356848 :=
+  join_safe 2 495488 (by decide) leaf630_229_safe union630_217_safe
+
+theorem union630_219_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(348042,401716),(241114,356848)] 356848 :=
+  join_safe 4 275834 (by decide) leaf630_228_safe union630_218_safe
+
+theorem union630_220_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(401716,482227),(241114,356848)] 356848 :=
+  join_safe 4 264261 (by decide) leaf630_234_safe leaf630_235_safe
+
+theorem union630_221_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(401716,482227),(241114,356848)] 356848 :=
+  join_safe 2 489754 (by decide) leaf630_233_safe union630_220_safe
+
+theorem union630_222_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(348042,482227),(241114,356848)] 356848 :=
+  join_safe 3 401716 (by decide) union630_219_safe union630_221_safe
+
+theorem union630_223_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(348042,482227),(241114,356848)] 356848 :=
+  join_safe 1 518000 (by decide) union630_215_safe union630_222_safe
+
+theorem union630_224_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(356848,407000),(356848,407000)] 407000 :=
+  join_safe 3 386939 (by decide) leaf630_236_safe leaf630_237_safe
+
+theorem union630_225_safe : Safe (rule630 table630) [(518000,560000),(489754,524160),(356848,407000),(356848,407000)] 407000 :=
+  join_safe 4 381924 (by decide) leaf630_239_safe leaf630_240_safe
+
+theorem union630_226_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(356848,407000),(356848,407000)] 407000 :=
+  join_safe 2 489754 (by decide) leaf630_238_safe union630_225_safe
+
+theorem union630_227_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(356848,407000),(356848,407000)] 407000 :=
+  join_safe 1 518000 (by decide) union630_224_safe union630_226_safe
+
+theorem union630_228_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(407000,482227),(356848,387710)] 387710 :=
+  join_safe 3 444614 (by decide) leaf630_241_safe leaf630_242_safe
+
+theorem union630_229_safe : Safe (rule630 table630) [(490000,518000),(466816,499574),(422045,470191),(406228,434004)] 318149 :=
+  join_safe 3 441303 (by decide) leaf630_245_safe leaf630_246_safe
+
+theorem union630_230_safe : Safe (rule630 table630) [(490000,518000),(466816,507763),(422045,470191),(406228,434004)] 318149 :=
+  join_safe 2 499574 (by decide) union630_229_safe leaf630_247_safe
+
+theorem union630_231_safe : Safe (rule630 table630) [(490000,518000),(466816,507763),(422045,482227),(406228,434004)] 318149 :=
+  join_safe 3 470191 (by decide) union630_230_safe leaf630_248_safe
+
+theorem union630_232_safe : Safe (rule630 table630) [(490000,518000),(466816,507763),(422045,482227),(387710,434004)] 318149 :=
+  join_safe 4 406228 (by decide) leaf630_244_safe union630_231_safe
+
+theorem union630_233_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 318149 :=
+  join_safe 2 507763 (by decide) union630_232_safe leaf630_249_safe
+
+theorem union630_234_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 334894 :=
+  join_safe 0 318149 (by decide) union630_233_safe leaf630_250_safe
+
+theorem union630_235_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 372105 :=
+  join_safe 0 334894 (by decide) union630_234_safe leaf630_251_safe
+
+theorem union630_236_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 391689 :=
+  join_safe 0 372105 (by decide) union630_235_safe leaf630_252_safe
+
+theorem union630_237_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 412304 :=
+  join_safe 0 391689 (by decide) union630_236_safe leaf630_253_safe
+
+theorem union630_238_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(422045,482227),(387710,434004)] 434004 :=
+  join_safe 0 412304 (by decide) union630_237_safe leaf630_254_safe
+
+theorem union630_239_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(407000,482227),(387710,434004)] 434004 :=
+  join_safe 3 422045 (by decide) leaf630_243_safe union630_238_safe
+
+theorem union630_240_safe : Safe (rule630 table630) [(490000,518000),(466816,518000),(407000,482227),(356848,434004)] 434004 :=
+  join_safe 4 387710 (by decide) union630_228_safe union630_239_safe
+
+theorem union630_241_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,482227),(356848,387710)] 387710 :=
+  join_safe 3 437091 (by decide) leaf630_255_safe leaf630_256_safe
+
+theorem union630_242_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,467182),(387710,434004)] 434004 :=
+  join_safe 3 431073 (by decide) leaf630_257_safe leaf630_258_safe
+
+theorem union630_243_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,482227),(387710,434004)] 434004 :=
+  join_safe 3 467182 (by decide) union630_242_safe leaf630_259_safe
+
+theorem union630_244_safe : Safe (rule630 table630) [(518000,560000),(466816,524160),(407000,482227),(356848,434004)] 434004 :=
+  join_safe 4 387710 (by decide) union630_241_safe union630_243_safe
+
+theorem union630_245_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(407000,482227),(356848,434004)] 434004 :=
+  join_safe 1 518000 (by decide) union630_240_safe union630_244_safe
+
+theorem union630_246_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(356848,482227),(356848,434004)] 434004 :=
+  join_safe 3 407000 (by decide) union630_227_safe union630_245_safe
+
+theorem union630_247_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(348042,482227),(241114,434004)] 434004 :=
+  join_safe 4 356848 (by decide) union630_223_safe union630_246_safe
+
+theorem union630_248_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(348042,482227),(241114,482227)] 482227 :=
+  join_safe 4 434004 (by decide) union630_247_safe leaf630_260_safe
+
+theorem union630_249_safe : Safe (rule630 table630) [(490000,560000),(466816,524160),(348042,482227)] 482227 :=
+  join_safe 0 241114 (by decide) leaf630_225_safe union630_248_safe
+
+theorem union630_250_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(348042,482227)] 482227 :=
+  join_safe 2 466816 (by decide) union630_214_safe union630_249_safe
+
+theorem union630_251_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(314496,482227)] 482227 :=
+  join_safe 3 348042 (by decide) union630_175_safe union630_250_safe
+
+theorem union630_252_safe : Safe (rule630 table630) [(490000,560000),(482227,524160),(482227,524160)] 393120 :=
+  join_safe 0 353808 (by decide) leaf630_261_safe leaf630_262_safe
+
+theorem union630_253_safe : Safe (rule630 table630) [(490000,560000),(482227,524160),(482227,524160)] 524160 :=
+  join_safe 0 393120 (by decide) union630_252_safe leaf630_263_safe
+
+theorem union630_254_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(314496,524160)] 524160 :=
+  join_safe 3 482227 (by decide) union630_251_safe union630_253_safe
+
+theorem union630_255_safe : Safe (rule630 table630) [(490000,560000),(409472,524160),(262080,524160)] 524160 :=
+  join_safe 3 314496 (by decide) leaf630_179_safe union630_254_safe
+
+theorem union630_256_safe : Safe (rule630 table630) [(490000,560000),(409472,524160)] 524160 :=
+  join_safe 0 262080 (by decide) leaf630_178_safe union630_255_safe
+
+theorem union630_257_safe : Safe (rule630 table630) [(490000,560000),(380800,524160)] 524160 :=
+  join_safe 2 409472 (by decide) union630_171_safe union630_256_safe
+
+theorem union630_258_safe : Safe (rule630 table630) [(524160,560000),(524160,560000)] 353780 :=
+  join_safe 1 545664 (by decide) leaf630_264_safe leaf630_265_safe
+
+theorem union630_259_safe : Safe (rule630 table630) [(538496,560000),(524160,560000),(353780,414428)] 352264 :=
+  join_safe 3 390169 (by decide) leaf630_267_safe leaf630_268_safe
+
+theorem union630_260_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,414428)] 352264 :=
+  join_safe 1 538496 (by decide) leaf630_266_safe union630_259_safe
+
+theorem union630_261_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,414428)] 414428 :=
+  join_safe 0 352264 (by decide) union630_260_safe leaf630_269_safe
+
+theorem union630_262_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,475076)] 451322 :=
+  join_safe 3 414428 (by decide) union630_261_safe leaf630_270_safe
+
+theorem union630_263_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,475076)] 475076 :=
+  join_safe 0 451322 (by decide) union630_262_safe leaf630_271_safe
+
+theorem union630_264_safe : Safe (rule630 table630) [(524160,560000),(524160,560000),(353780,505400)] 505400 :=
+  join_safe 3 475076 (by decide) union630_263_safe leaf630_272_safe
+
+theorem union630_265_safe : Safe (rule630 table630) [(524160,560000),(524160,560000)] 505400 :=
+  join_safe 0 353780 (by decide) union630_258_safe union630_264_safe
+
+theorem union630_266_safe : Safe (rule630 table630) [(524160,560000),(524160,560000)] 532000 :=
+  join_safe 0 505400 (by decide) union630_265_safe leaf630_273_safe
+
+theorem union630_267_safe : Safe (rule630 table630) [(524160,560000),(524160,560000)] 560000 :=
+  join_safe 0 532000 (by decide) union630_266_safe leaf630_274_safe
+
+theorem union630_268_safe : Safe (rule630 table630) [(490000,560000),(380800,560000)] 560000 :=
+  join_safe 2 524160 (by decide) union630_257_safe union630_267_safe
+
+theorem union630_269_safe : Safe (rule630 table630) [(490000,560000),(336000,560000)] 560000 :=
+  join_safe 2 380800 (by decide) union630_166_safe union630_268_safe
+
+theorem union630_270_safe : Safe (rule630 table630) [(490000,560000),(280000,560000)] 560000 :=
+  join_safe 2 336000 (by decide) leaf630_165_safe union630_269_safe
+
+theorem union630_271_safe : Safe (rule630 table630) [(490000,560000)] 560000 :=
+  join_safe 0 280000 (by decide) leaf630_164_safe union630_270_safe
+
+theorem union630_272_safe : Safe (rule630 table630) [(420000,560000)] 560000 :=
+  join_safe 1 490000 (by decide) union630_161_safe union630_271_safe
+
+theorem union630_273_safe : Safe (rule630 table630) [] 560000 :=
+  join_safe 0 420000 (by decide) union630_66_safe union630_272_safe
+
+theorem union630_274_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(260622,364871)] 364871 :=
+  join_safe 3 333596 (by decide) leaf630_279_safe leaf630_280_safe
+
+theorem union630_275_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370),(325778,434370)] 434370 :=
+  join_safe 4 380074 (by decide) leaf630_283_safe leaf630_284_safe
+
+theorem union630_276_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370),(217185,434370)] 434370 :=
+  join_safe 4 325778 (by decide) leaf630_282_safe union630_275_safe
+
+theorem union630_277_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(364871,434370)] 434370 :=
+  join_safe 0 217185 (by decide) leaf630_281_safe union630_276_safe
+
+theorem union630_278_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(260622,434370)] 434370 :=
+  join_safe 3 364871 (by decide) union630_274_safe union630_277_safe
+
+theorem union630_279_safe : Safe (rule630 table630) [(560000,608000),(370804,434370),(217185,434370)] 434370 :=
+  join_safe 3 260622 (by decide) leaf630_278_safe union630_278_safe
+
+theorem union630_280_safe : Safe (rule630 table630) [(560000,608000),(370804,434370)] 434370 :=
+  join_safe 0 217185 (by decide) leaf630_277_safe union630_279_safe
+
+theorem union630_281_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(351861,396307)] 396307 :=
+  join_safe 0 336861 (by decide) leaf630_288_safe leaf630_289_safe
+
+theorem union630_282_safe : Safe (rule630 table630) [(574400,608000),(434370,462975),(396307,462975)] 439826 :=
+  join_safe 1 587840 (by decide) leaf630_291_safe leaf630_292_safe
+
+theorem union630_283_safe : Safe (rule630 table630) [(574400,608000),(434370,462975),(396307,462975)] 462975 :=
+  join_safe 0 439826 (by decide) union630_282_safe leaf630_293_safe
+
+theorem union630_284_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(396307,462975)] 462975 :=
+  join_safe 1 574400 (by decide) leaf630_290_safe union630_283_safe
+
+theorem union630_285_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(351861,462975)] 462975 :=
+  join_safe 3 396307 (by decide) union630_281_safe union630_284_safe
+
+theorem union630_286_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(277785,462975)] 462975 :=
+  join_safe 3 351861 (by decide) leaf630_287_safe union630_285_safe
+
+theorem union630_287_safe : Safe (rule630 table630) [(560000,608000),(434370,462975),(231488,462975)] 462975 :=
+  join_safe 3 277785 (by decide) leaf630_286_safe union630_286_safe
+
+theorem union630_288_safe : Safe (rule630 table630) [(560000,608000),(434370,462975)] 462975 :=
+  join_safe 0 231488 (by decide) leaf630_285_safe union630_287_safe
+
+theorem union630_289_safe : Safe (rule630 table630) [(560000,574400),(462975,529720),(327102,397555),(289420,365751)] 365751 :=
+  join_safe 2 489673 (by decide) leaf630_298_safe leaf630_299_safe
+
+theorem union630_290_safe : Safe (rule630 table630) [(574400,608000),(462975,489673),(327102,397555),(312319,365751)] 365751 :=
+  join_safe 3 348238 (by decide) leaf630_301_safe leaf630_302_safe
+
+theorem union630_291_safe : Safe (rule630 table630) [(574400,608000),(462975,489673),(327102,397555),(289420,365751)] 365751 :=
+  join_safe 4 312319 (by decide) leaf630_300_safe union630_290_safe
+
+theorem union630_292_safe : Safe (rule630 table630) [(574400,608000),(489673,529720),(327102,397555),(289420,365751)] 365751 :=
+  join_safe 1 591200 (by decide) leaf630_303_safe leaf630_304_safe
+
+theorem union630_293_safe : Safe (rule630 table630) [(574400,608000),(462975,529720),(327102,397555),(289420,365751)] 365751 :=
+  join_safe 2 489673 (by decide) union630_291_safe union630_292_safe
+
+theorem union630_294_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555),(289420,365751)] 365751 :=
+  join_safe 1 574400 (by decide) union630_289_safe union630_293_safe
+
+theorem union630_295_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555),(238533,365751)] 365751 :=
+  join_safe 4 289420 (by decide) leaf630_297_safe union630_294_safe
+
+theorem union630_296_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555),(238533,397555)] 397555 :=
+  join_safe 4 365751 (by decide) union630_295_safe leaf630_305_safe
+
+theorem union630_297_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,397555)] 397555 :=
+  join_safe 0 238533 (by decide) leaf630_296_safe union630_296_safe
+
+theorem union630_298_safe : Safe (rule630 table630) [(560000,574400),(462975,529720),(397555,482098)] 345168 :=
+  join_safe 2 496348 (by decide) leaf630_306_safe leaf630_307_safe
+
+theorem union630_299_safe : Safe (rule630 table630) [(560000,574400),(462975,529720),(397555,482098)] 431460 :=
+  join_safe 0 345168 (by decide) union630_298_safe leaf630_308_safe
+
+theorem union630_300_safe : Safe (rule630 table630) [(587840,608000),(462975,496348),(397555,482098)] 409887 :=
+  join_safe 3 422918 (by decide) leaf630_310_safe leaf630_311_safe
+
+theorem union630_301_safe : Safe (rule630 table630) [(574400,608000),(462975,496348),(397555,482098)] 409887 :=
+  join_safe 1 587840 (by decide) leaf630_309_safe union630_300_safe
+
+theorem union630_302_safe : Safe (rule630 table630) [(574400,608000),(462975,496348),(397555,482098)] 431460 :=
+  join_safe 0 409887 (by decide) union630_301_safe leaf630_312_safe
+
+theorem union630_303_safe : Safe (rule630 table630) [(574400,608000),(496348,529720),(397555,482098)] 431460 :=
+  join_safe 1 591200 (by decide) leaf630_313_safe leaf630_314_safe
+
+theorem union630_304_safe : Safe (rule630 table630) [(574400,608000),(462975,529720),(397555,482098)] 431460 :=
+  join_safe 2 496348 (by decide) union630_302_safe union630_303_safe
+
+theorem union630_305_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,482098)] 431460 :=
+  join_safe 1 574400 (by decide) union630_299_safe union630_304_safe
+
+theorem union630_306_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234)] 431460 :=
+  join_safe 3 482098 (by decide) union630_305_safe leaf630_315_safe
+
+theorem union630_307_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234)] 454168 :=
+  join_safe 0 431460 (by decide) union630_306_safe leaf630_316_safe
+
+theorem union630_308_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234)] 478072 :=
+  join_safe 0 454168 (by decide) union630_307_safe leaf630_317_safe
+
+theorem union630_309_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(397555,503234)] 503234 :=
+  join_safe 0 478072 (by decide) union630_308_safe leaf630_318_safe
+
+theorem union630_310_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(327102,503234)] 503234 :=
+  join_safe 3 397555 (by decide) union630_297_safe union630_309_safe
+
+theorem union630_311_safe : Safe (rule630 table630) [(560000,608000),(462975,529720),(251617,503234)] 503234 :=
+  join_safe 3 327102 (by decide) leaf630_295_safe union630_310_safe
+
+theorem union630_312_safe : Safe (rule630 table630) [(560000,608000),(462975,529720)] 503234 :=
+  join_safe 0 251617 (by decide) leaf630_294_safe union630_311_safe
+
+theorem union630_313_safe : Safe (rule630 table630) [(560000,608000),(434370,529720)] 503234 :=
+  join_safe 2 462975 (by decide) union630_288_safe union630_312_safe
+
+theorem union630_314_safe : Safe (rule630 table630) [(560000,608000),(434370,529720)] 529720 :=
+  join_safe 0 503234 (by decide) union630_313_safe leaf630_319_safe
+
+theorem union630_315_safe : Safe (rule630 table630) [(560000,608000),(370804,529720)] 529720 :=
+  join_safe 2 434370 (by decide) union630_280_safe union630_314_safe
+
+theorem union630_316_safe : Safe (rule630 table630) [(560000,608000),(264860,529720)] 529720 :=
+  join_safe 2 370804 (by decide) leaf630_276_safe union630_315_safe
+
+theorem union630_317_safe : Safe (rule630 table630) [(560000,608000)] 529720 :=
+  join_safe 0 264860 (by decide) leaf630_275_safe union630_316_safe
+
+theorem union630_318_safe : Safe (rule630 table630) [(608000,656000),(358408,423246),(296272,423246)] 423246 :=
+  join_safe 3 372456 (by decide) leaf630_323_safe leaf630_324_safe
+
+theorem union630_319_safe : Safe (rule630 table630) [(608000,656000),(358408,423246)] 423246 :=
+  join_safe 0 296272 (by decide) leaf630_322_safe union630_318_safe
+
+theorem union630_320_safe : Safe (rule630 table630) [(608000,656000),(315183,423246)] 423246 :=
+  join_safe 2 358408 (by decide) leaf630_321_safe union630_319_safe
+
+theorem union630_321_safe : Safe (rule630 table630) [(608000,627200),(423246,450262),(337696,450262)] 450262 :=
+  join_safe 3 393979 (by decide) leaf630_326_safe leaf630_327_safe
+
+theorem union630_322_safe : Safe (rule630 table630) [(608000,627200),(423246,450262)] 450262 :=
+  join_safe 0 337696 (by decide) leaf630_325_safe union630_321_safe
+
+theorem union630_323_safe : Safe (rule630 table630) [(627200,656000),(423246,450262),(315183,450262)] 450262 :=
+  join_safe 3 382722 (by decide) leaf630_329_safe leaf630_330_safe
+
+theorem union630_324_safe : Safe (rule630 table630) [(627200,656000),(423246,450262)] 450262 :=
+  join_safe 0 315183 (by decide) leaf630_328_safe union630_323_safe
+
+theorem union630_325_safe : Safe (rule630 table630) [(608000,656000),(423246,450262)] 450262 :=
+  join_safe 1 627200 (by decide) union630_322_safe union630_324_safe
+
+theorem union630_326_safe : Safe (rule630 table630) [(608000,656000),(315183,450262)] 450262 :=
+  join_safe 2 423246 (by decide) union630_320_safe union630_325_safe
+
+theorem union630_327_safe : Safe (rule630 table630) [(608000,656000)] 450262 :=
+  join_safe 0 315183 (by decide) leaf630_320_safe union630_326_safe
+
+theorem union630_328_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(331430,391012)] 391012 :=
+  join_safe 0 293259 (by decide) leaf630_334_safe leaf630_335_safe
+
+theorem union630_329_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(316534,391012)] 391012 :=
+  join_safe 3 331430 (by decide) leaf630_333_safe union630_328_safe
+
+theorem union630_330_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(391012,465491)] 465491 :=
+  join_safe 3 420804 (by decide) leaf630_336_safe leaf630_337_safe
+
+theorem union630_331_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(316534,465491)] 465491 :=
+  join_safe 3 391012 (by decide) union630_329_safe union630_330_safe
+
+theorem union630_332_safe : Safe (rule630 table630) [(608000,632000),(450262,489991),(279295,465491)] 465491 :=
+  join_safe 3 316534 (by decide) leaf630_332_safe union630_331_safe
+
+theorem union630_333_safe : Safe (rule630 table630) [(608000,632000),(450262,489991)] 465491 :=
+  join_safe 0 279295 (by decide) leaf630_331_safe union630_332_safe
+
+theorem union630_334_safe : Safe (rule630 table630) [(608000,632000),(450262,489991)] 489991 :=
+  join_safe 0 465491 (by decide) union630_333_safe leaf630_338_safe
+
+theorem union630_335_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(381501,454168)] 454168 :=
+  join_safe 3 410568 (by decide) leaf630_342_safe leaf630_343_safe
+
+theorem union630_336_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(308834,454168)] 454168 :=
+  join_safe 3 381501 (by decide) leaf630_341_safe union630_335_safe
+
+theorem union630_337_safe : Safe (rule630 table630) [(608000,632000),(489991,529720),(272501,454168)] 454168 :=
+  join_safe 3 308834 (by decide) leaf630_340_safe union630_336_safe
+
+theorem union630_338_safe : Safe (rule630 table630) [(608000,632000),(489991,529720)] 454168 :=
+  join_safe 0 272501 (by decide) leaf630_339_safe union630_337_safe
+
+theorem union630_339_safe : Safe (rule630 table630) [(608000,632000),(489991,529720)] 478072 :=
+  join_safe 0 454168 (by decide) union630_338_safe leaf630_344_safe
+
+theorem union630_340_safe : Safe (rule630 table630) [(608000,632000),(489991,529720)] 503234 :=
+  join_safe 0 478072 (by decide) union630_339_safe leaf630_345_safe
+
+theorem union630_341_safe : Safe (rule630 table630) [(608000,632000),(450262,529720)] 503234 :=
+  join_safe 2 489991 (by decide) union630_334_safe union630_340_safe
+
+theorem union630_342_safe : Safe (rule630 table630) [(632000,656000),(450262,474099)] 450394 :=
+  join_safe 0 427874 (by decide) leaf630_346_safe leaf630_347_safe
+
+theorem union630_343_safe : Safe (rule630 table630) [(632000,656000),(450262,474099)] 474099 :=
+  join_safe 0 450394 (by decide) union630_342_safe leaf630_348_safe
+
+theorem union630_344_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(293393,431460)] 431460 :=
+  join_safe 3 362426 (by decide) leaf630_351_safe leaf630_352_safe
+
+theorem union630_345_safe : Safe (rule630 table630) [(632000,656000),(474099,529720),(258876,431460)] 431460 :=
+  join_safe 3 293393 (by decide) leaf630_350_safe union630_344_safe
+
+theorem union630_346_safe : Safe (rule630 table630) [(632000,656000),(474099,529720)] 431460 :=
+  join_safe 0 258876 (by decide) leaf630_349_safe union630_345_safe
+
+theorem union630_347_safe : Safe (rule630 table630) [(632000,656000),(474099,529720)] 454168 :=
+  join_safe 0 431460 (by decide) union630_346_safe leaf630_353_safe
+
+theorem union630_348_safe : Safe (rule630 table630) [(632000,656000),(474099,529720)] 478072 :=
+  join_safe 0 454168 (by decide) union630_347_safe leaf630_354_safe
+
+theorem union630_349_safe : Safe (rule630 table630) [(632000,656000),(474099,529720)] 503234 :=
+  join_safe 0 478072 (by decide) union630_348_safe leaf630_355_safe
+
+theorem union630_350_safe : Safe (rule630 table630) [(632000,656000),(450262,529720)] 503234 :=
+  join_safe 2 474099 (by decide) union630_343_safe union630_349_safe
+
+theorem union630_351_safe : Safe (rule630 table630) [(608000,656000),(450262,529720)] 503234 :=
+  join_safe 1 632000 (by decide) union630_341_safe union630_350_safe
+
+theorem union630_352_safe : Safe (rule630 table630) [(608000,656000),(450262,529720)] 529720 :=
+  join_safe 0 503234 (by decide) union630_351_safe leaf630_356_safe
+
+theorem union630_353_safe : Safe (rule630 table630) [(608000,656000)] 529720 :=
+  join_safe 0 450262 (by decide) union630_327_safe union630_352_safe
+
+theorem union630_354_safe : Safe (rule630 table630) [(560000,656000)] 529720 :=
+  join_safe 1 608000 (by decide) union630_317_safe union630_353_safe
+
+theorem union630_355_safe : Safe (rule630 table630) [(560000,579200),(529720,555894)] 446367 :=
+  join_safe 0 357094 (by decide) leaf630_357_safe leaf630_358_safe
+
+theorem union630_356_safe : Safe (rule630 table630) [(579200,608000),(529720,555894)] 424049 :=
+  join_safe 0 360442 (by decide) leaf630_359_safe leaf630_360_safe
+
+theorem union630_357_safe : Safe (rule630 table630) [(579200,608000),(529720,555894)] 446367 :=
+  join_safe 0 424049 (by decide) union630_356_safe leaf630_361_safe
+
+theorem union630_358_safe : Safe (rule630 table630) [(560000,608000),(529720,555894)] 446367 :=
+  join_safe 1 579200 (by decide) union630_355_safe union630_357_safe
+
+theorem union630_359_safe : Safe (rule630 table630) [(584000,608000),(555894,595156)] 446367 :=
+  join_safe 2 571599 (by decide) leaf630_363_safe leaf630_364_safe
+
+theorem union630_360_safe : Safe (rule630 table630) [(560000,608000),(555894,595156)] 446367 :=
+  join_safe 1 584000 (by decide) leaf630_362_safe union630_359_safe
+
+theorem union630_361_safe : Safe (rule630 table630) [(560000,608000),(529720,595156)] 446367 :=
+  join_safe 2 555894 (by decide) union630_358_safe union630_360_safe
+
+theorem union630_362_safe : Safe (rule630 table630) [(608000,632000),(548042,575525)] 446367 :=
+  join_safe 0 424049 (by decide) leaf630_366_safe leaf630_367_safe
+
+theorem union630_363_safe : Safe (rule630 table630) [(608000,632000),(529720,575525)] 446367 :=
+  join_safe 2 548042 (by decide) leaf630_365_safe union630_362_safe
+
+theorem union630_364_safe : Safe (rule630 table630) [(608000,656000),(529720,575525)] 446367 :=
+  join_safe 1 632000 (by decide) union630_363_safe leaf630_368_safe
+
+theorem union630_365_safe : Safe (rule630 table630) [(608000,656000),(529720,595156)] 446367 :=
+  join_safe 2 575525 (by decide) union630_364_safe leaf630_369_safe
+
+theorem union630_366_safe : Safe (rule630 table630) [(560000,656000),(529720,595156)] 446367 :=
+  join_safe 1 608000 (by decide) union630_361_safe union630_365_safe
+
+theorem union630_367_safe : Safe (rule630 table630) [(594560,617600),(553495,567673),(553495,565398)] 161138 :=
+  join_safe 1 603776 (by decide) leaf630_376_safe leaf630_377_safe
+
+theorem union630_368_safe : Safe (rule630 table630) [(594560,617600),(549351,567673),(541592,565398)] 161138 :=
+  join_safe 3 553495 (by decide) leaf630_375_safe union630_367_safe
+
+theorem union630_369_safe : Safe (rule630 table630) [(594560,617600),(549351,567673),(541592,565398)] 322277 :=
+  join_safe 0 161138 (by decide) union630_368_safe leaf630_378_safe
+
+theorem union630_370_safe : Safe (rule630 table630) [(579200,617600),(549351,567673),(541592,565398)] 322277 :=
+  join_safe 1 594560 (by decide) leaf630_374_safe union630_369_safe
+
+theorem union630_371_safe : Safe (rule630 table630) [(581658,591488),(572436,581962),(555876,565398)] 80569 :=
+  join_safe 1 583624 (by decide) leaf630_383_safe leaf630_384_safe
+
+theorem union630_372_safe : Safe (rule630 table630) [(581658,591488),(572436,581962),(555876,565398)] 161138 :=
+  join_safe 0 80569 (by decide) union630_371_safe leaf630_385_safe
+
+theorem union630_373_safe : Safe (rule630 table630) [(581658,591488),(572436,581962),(546353,565398)] 161138 :=
+  join_safe 3 555876 (by decide) leaf630_382_safe union630_372_safe
+
+theorem union630_374_safe : Safe (rule630 table630) [(581962,591488),(581962,591488),(546353,565398)] 161138 :=
+  join_safe 3 557780 (by decide) leaf630_386_safe leaf630_387_safe
+
+theorem union630_375_safe : Safe (rule630 table630) [(581658,591488),(572436,591488),(546353,565398)] 161138 :=
+  join_safe 2 581962 (by decide) union630_373_safe union630_374_safe
+
+theorem union630_376_safe : Safe (rule630 table630) [(579200,591488),(572436,591488),(546353,565398)] 161138 :=
+  join_safe 1 581658 (by decide) leaf630_381_safe union630_375_safe
+
+theorem union630_377_safe : Safe (rule630 table630) [(579200,591488),(572436,591488),(541592,565398)] 161138 :=
+  join_safe 3 546353 (by decide) leaf630_380_safe union630_376_safe
+
+theorem union630_378_safe : Safe (rule630 table630) [(579200,591488),(567673,591488),(541592,565398)] 161138 :=
+  join_safe 2 572436 (by decide) leaf630_379_safe union630_377_safe
+
+theorem union630_379_safe : Safe (rule630 table630) [(591488,609920),(567673,589659),(541592,555876)] 161138 :=
+  join_safe 2 578666 (by decide) leaf630_388_safe leaf630_389_safe
+
+theorem union630_380_safe : Safe (rule630 table630) [(591488,606234),(567673,576468),(555876,565398)] 161138 :=
+  join_safe 1 597386 (by decide) leaf630_390_safe leaf630_391_safe
+
+theorem union630_381_safe : Safe (rule630 table630) [(591488,606234),(567673,585262),(555876,565398)] 161138 :=
+  join_safe 2 576468 (by decide) union630_380_safe leaf630_392_safe
+
+theorem union630_382_safe : Safe (rule630 table630) [(591488,609920),(567673,585262),(555876,565398)] 161138 :=
+  join_safe 1 606234 (by decide) union630_381_safe leaf630_393_safe
+
+theorem union630_383_safe : Safe (rule630 table630) [(591488,609920),(567673,589659),(555876,565398)] 161138 :=
+  join_safe 2 585262 (by decide) union630_382_safe leaf630_394_safe
+
+theorem union630_384_safe : Safe (rule630 table630) [(591488,609920),(567673,589659),(541592,565398)] 161138 :=
+  join_safe 3 555876 (by decide) union630_379_safe union630_383_safe
+
+theorem union630_385_safe : Safe (rule630 table630) [(591488,609920),(567673,595156),(541592,565398)] 161138 :=
+  join_safe 2 589659 (by decide) union630_384_safe leaf630_395_safe
+
+theorem union630_386_safe : Safe (rule630 table630) [(579200,609920),(567673,595156),(541592,565398)] 161138 :=
+  join_safe 1 591488 (by decide) union630_378_safe union630_385_safe
+
+theorem union630_387_safe : Safe (rule630 table630) [(579200,617600),(567673,595156),(541592,565398)] 161138 :=
+  join_safe 1 609920 (by decide) union630_386_safe leaf630_396_safe
+
+theorem union630_388_safe : Safe (rule630 table630) [(579200,617600),(567673,595156),(541592,565398)] 322277 :=
+  join_safe 0 161138 (by decide) union630_387_safe leaf630_397_safe
+
+theorem union630_389_safe : Safe (rule630 table630) [(579200,617600),(549351,595156),(541592,565398)] 322277 :=
+  join_safe 2 567673 (by decide) union630_370_safe union630_388_safe
+
+theorem union630_390_safe : Safe (rule630 table630) [(579200,617600),(549351,595156),(505882,565398)] 322277 :=
+  join_safe 3 541592 (by decide) leaf630_373_safe union630_389_safe
+
+theorem union630_391_safe : Safe (rule630 table630) [(579200,617600),(549351,595156),(505882,565398)] 537128 :=
+  join_safe 0 322277 (by decide) union630_390_safe leaf630_398_safe
+
+theorem union630_392_safe : Safe (rule630 table630) [(579200,617600),(529720,595156),(505882,565398)] 537128 :=
+  join_safe 2 549351 (by decide) leaf630_372_safe union630_391_safe
+
+theorem union630_393_safe : Safe (rule630 table630) [(579200,656000),(529720,595156),(505882,565398)] 537128 :=
+  join_safe 1 617600 (by decide) union630_392_safe leaf630_399_safe
+
+theorem union630_394_safe : Safe (rule630 table630) [(579200,656000),(529720,595156),(446367,565398)] 537128 :=
+  join_safe 3 505882 (by decide) leaf630_371_safe union630_393_safe
+
+theorem union630_395_safe : Safe (rule630 table630) [(579200,656000),(529720,595156),(446367,565398)] 565398 :=
+  join_safe 0 537128 (by decide) union630_394_safe leaf630_400_safe
+
+theorem union630_396_safe : Safe (rule630 table630) [(560000,656000),(529720,595156),(446367,565398)] 565398 :=
+  join_safe 1 579200 (by decide) leaf630_370_safe union630_395_safe
+
+theorem union630_397_safe : Safe (rule630 table630) [(576270,586418),(570754,583253),(565398,577896)] 89274 :=
+  join_safe 2 578253 (by decide) leaf630_403_safe leaf630_404_safe
+
+theorem union630_398_safe : Safe (rule630 table630) [(576270,586418),(570754,583253),(565398,577896)] 178547 :=
+  join_safe 0 89274 (by decide) union630_397_safe leaf630_405_safe
+
+theorem union630_399_safe : Safe (rule630 table630) [(576270,586418),(565398,583253),(565398,577896)] 178547 :=
+  join_safe 2 570754 (by decide) leaf630_402_safe union630_398_safe
+
+theorem union630_400_safe : Safe (rule630 table630) [(576270,601639),(565398,583253),(565398,577896)] 178547 :=
+  join_safe 1 586418 (by decide) union630_399_safe leaf630_406_safe
+
+theorem union630_401_safe : Safe (rule630 table630) [(576270,601639),(565398,583253),(565398,583253)] 178547 :=
+  join_safe 3 577896 (by decide) union630_400_safe leaf630_407_safe
+
+theorem union630_402_safe : Safe (rule630 table630) [(576270,601639),(565398,583253),(565398,583253)] 357094 :=
+  join_safe 0 178547 (by decide) union630_401_safe leaf630_408_safe
+
+theorem union630_403_safe : Safe (rule630 table630) [(576270,601639),(565398,595156),(565398,595156)] 357094 :=
+  join_safe 2 583253 (by decide) union630_402_safe leaf630_409_safe
+
+theorem union630_404_safe : Safe (rule630 table630) [(565398,601639),(565398,595156),(565398,595156)] 357094 :=
+  join_safe 1 576270 (by decide) leaf630_401_safe union630_403_safe
+
+theorem union630_405_safe : Safe (rule630 table630) [(565398,601639),(565398,595156),(565398,595156)] 595156 :=
+  join_safe 0 357094 (by decide) union630_404_safe leaf630_410_safe
+
+theorem union630_406_safe : Safe (rule630 table630) [(565398,656000),(565398,595156),(565398,595156)] 595156 :=
+  join_safe 1 601639 (by decide) union630_405_safe leaf630_411_safe
+
+theorem union630_407_safe : Safe (rule630 table630) [(560000,656000),(529720,595156),(446367,595156)] 595156 :=
+  join_safe 3 565398 (by decide) union630_396_safe union630_406_safe
+
+theorem union630_408_safe : Safe (rule630 table630) [(560000,656000),(529720,595156)] 595156 :=
+  join_safe 0 446367 (by decide) union630_366_safe union630_407_safe
+
+theorem union630_409_safe : Safe (rule630 table630) [(560000,656000),(529720,623200)] 623200 :=
+  join_safe 2 595156 (by decide) union630_408_safe leaf630_412_safe
+
+theorem union630_410_safe : Safe (rule630 table630) [(560000,656000)] 623200 :=
+  join_safe 0 529720 (by decide) union630_354_safe union630_409_safe
+
+theorem union630_411_safe : Safe (rule630 table630) [(560000,656000)] 656000 :=
+  join_safe 0 623200 (by decide) union630_410_safe leaf630_413_safe
+
+theorem union630_412_safe : Safe (rule630 table630) [(656000,694400),(425372,472635)] 472635 :=
+  join_safe 1 675200 (by decide) leaf630_415_safe leaf630_416_safe
+
+theorem union630_413_safe : Safe (rule630 table630) [(656000,694400)] 472635 :=
+  join_safe 0 425372 (by decide) leaf630_414_safe union630_412_safe
+
+theorem union630_414_safe : Safe (rule630 table630) [(694400,732800)] 472635 :=
+  join_safe 0 425372 (by decide) leaf630_417_safe leaf630_418_safe
+
+theorem union630_415_safe : Safe (rule630 table630) [(656000,732800)] 472635 :=
+  join_safe 1 694400 (by decide) union630_413_safe union630_414_safe
+
+theorem union630_416_safe : Safe (rule630 table630) [(656000,682880),(472635,525150)] 399114 :=
+  join_safe 1 669440 (by decide) leaf630_419_safe leaf630_420_safe
+
+theorem union630_417_safe : Safe (rule630 table630) [(656000,682880),(472635,525150)] 420120 :=
+  join_safe 0 399114 (by decide) union630_416_safe leaf630_421_safe
+
+theorem union630_418_safe : Safe (rule630 table630) [(656000,709760),(472635,525150)] 420120 :=
+  join_safe 1 682880 (by decide) union630_417_safe leaf630_422_safe
+
+theorem union630_419_safe : Safe (rule630 table630) [(656000,709760),(472635,525150)] 525150 :=
+  join_safe 0 420120 (by decide) union630_418_safe leaf630_423_safe
+
+theorem union630_420_safe : Safe (rule630 table630) [(656000,732800),(472635,525150)] 525150 :=
+  join_safe 1 709760 (by decide) union630_419_safe leaf630_424_safe
+
+theorem union630_421_safe : Safe (rule630 table630) [(656000,732800)] 525150 :=
+  join_safe 0 472635 (by decide) union630_415_safe union630_420_safe
+
+theorem union630_422_safe : Safe (rule630 table630) [(656000,732800)] 552790 :=
+  join_safe 0 525150 (by decide) union630_421_safe leaf630_425_safe
+
+theorem union630_423_safe : Safe (rule630 table630) [(656000,732800)] 581884 :=
+  join_safe 0 552790 (by decide) union630_422_safe leaf630_426_safe
+
+theorem union630_424_safe : Safe (rule630 table630) [(656000,732800)] 612509 :=
+  join_safe 0 581884 (by decide) union630_423_safe leaf630_427_safe
+
+theorem union630_425_safe : Safe (rule630 table630) [(656000,752000)] 612509 :=
+  join_safe 1 732800 (by decide) union630_424_safe leaf630_428_safe
+
+theorem union630_426_safe : Safe (rule630 table630) [(656000,752000)] 644746 :=
+  join_safe 0 612509 (by decide) union630_425_safe leaf630_429_safe
+
+theorem union630_427_safe : Safe (rule630 table630) [(656000,752000)] 678680 :=
+  join_safe 0 644746 (by decide) union630_426_safe leaf630_430_safe
+
+theorem union630_428_safe : Safe (rule630 table630) [(656000,752000)] 714400 :=
+  join_safe 0 678680 (by decide) union630_427_safe leaf630_431_safe
+
+theorem union630_429_safe : Safe (rule630 table630) [(656000,752000)] 752000 :=
+  join_safe 0 714400 (by decide) union630_428_safe leaf630_432_safe
+
+theorem union630_430_safe : Safe (rule630 table630) [(560000,752000)] 752000 :=
+  join_safe 1 656000 (by decide) union630_411_safe union630_429_safe
+
+theorem union630_431_safe : Safe (rule630 table630) [(560000,800000)] 800000 :=
+  join_safe 1 752000 (by decide) union630_430_safe leaf630_433_safe
+
+theorem union630_432_safe : Safe (rule630 table630) [] 800000 :=
+  join_safe 0 560000 (by decide) union630_273_safe union630_431_safe
+
+theorem root630 : Safe (rule630 table630) [] 800000 := union630_432_safe
+
+end Halfspace.G.Cert
